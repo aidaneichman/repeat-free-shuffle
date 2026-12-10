@@ -1,0 +1,13 @@
+selection matches e6: True 100
+0 / 424 11s
+50 / 424 307s
+100 / 424 433s
+150 / 424 484s
+200 / 424 538s
+250 / 424 573s
+300 / 424 599s
+350 / 424 619s
+400 / 424 635s
+PHASE sim done 641s
+PHASE timing done 35s
+PHASE report done 0s

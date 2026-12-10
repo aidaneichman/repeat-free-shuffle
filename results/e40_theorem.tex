@@ -1,0 +1,207 @@
+% E40. The mixed chain on (k,k-1,1) mixes in order N^2 steps.
+% Standalone file. The part between BEGIN PASTE and END PASTE uses only macros that main.tex
+% already defines (\tv, theorem, lemma, proof, booktabs) and can be pasted into Section 8 and
+% Appendix A. Every number in the table is from results/e40_mixed_chain.json.
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage{newtxtext,newtxmath}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\tv}[1]{\|#1\|}
+\setcounter{theorem}{9}
+\begin{document}
+
+% ---------------------------------------------------------------- BEGIN PASTE
+\subsection*{The mixed chain needs about $N^2$ steps}
+
+Insert moves bring the mixing time on $(k,k-1,1)$ down from order $N^4$ to order $N^2$, and no further.
+
+\begin{theorem}\label{thm:mixed}
+For the pattern $(k,k-1,1)$ with $k\ge 3$ and $N=2k$, the mixed chain has mixing time
+\[
+  \tau(1/4)\;\ge\;\Bigl(\frac{N(N-1)}{5}-1\Bigr)\ln 2 .
+\]
+For $k\ge 6$ it also has
+\[
+  \tau(1/4)\;\le\;\frac{\ln 4}{4}\cdot\frac{k+1}{k-5}\,N^2+(N+2)\ln(4N)+2 ,
+\]
+and the right side is at most $N^2$ once $k\ge 11$.
+\end{theorem}
+
+For large $N$ the two bounds are about $0.139\,N^2$ and $0.347\,N^2$. The computed value is about $0.236\,N^2$ (Table~\ref{tab:mixed}). For $3\le k\le 10$ the computed mixing time is below $N^2/4$, so $\tau(1/4)\le N^2$ holds for every $k\ge 3$.
+
+\paragraph{The idea.} The words fall into three clusters: the path words, the left jump words and the right jump words. Inside a cluster the chain moves freely. One insert of $C$ takes any path word to any other path word, and one swap of $C$ with a $B$ takes any left jump word to any other. A proposal of the right kind comes up about once every $N$ steps, so each cluster mixes in about $N$ steps. Between clusters the chain is slow. In a jump word, $C$ is locked between two $A$'s, and only a handful of the roughly $N^2$ proposals unlock it. A jump word leaves its cluster with probability about $4/N^2$ per step. So the chain behaves like a chain on three states that takes one step every $N^2$ proposals or so. The lower bound says the clusters are that sticky. The upper bound says they are no stickier: every jump word has four inserts that lead to path words.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+$k$ & $N$ & lower bound & computed $\tau(1/4)$ & upper bound & $\tau(1/4)/N^2$ & $k^2(1-\lambda_2)$ \\
+\midrule
+6 & 12 & 18 & 35 & 400 & 0.243 & 1.213 \\
+10 & 20 & 52 & 96 & 397 & 0.240 & 1.181 \\
+20 & 40 & 216 & 381 & 985 & 0.238 & 1.154 \\
+40 & 80 & 876 & 1{,}515 & 3{,}066 & 0.237 & 1.140 \\
+80 & 160 & 3{,}527 & 6{,}046 & 10{,}623 & 0.236 & 1.132 \\
+120 & 240 & 7{,}952 & 13{,}594 & 22{,}659 & 0.236 & 1.130 \\
+\bottomrule
+\end{tabular}
+\caption{The mixed chain on $(k,k-1,1)$. The lower bound is that of Theorem~\ref{thm:mixed}, rounded up. The upper bound is $s+t$ from the end of the proof, which is slightly smaller than the formula in the theorem. Lemmas~\ref{lem:sticky} and~\ref{lem:gap} put the last column between $(k-5)/(k+1)$ and $5k/(4k-2)$.}
+\label{tab:mixed}
+\end{table}
+
+\subsection*{Proof of Theorem~\ref{thm:mixed}}
+
+\textbf{Setup.} We keep the notation from the proof of Theorem~\ref{thm:slow}. Let $W_i$ be the path word with $C$ at position $i$, for $1\le i\le N$. The left jump words are $J_i=(BA)^iC(AB)^{k-1-i}A$ and the right ones are $J'_i=A(BA)^{k-1-i}C(AB)^i$, for $1\le i\le k-1$. Reversal maps $W_i$ to $W_{N+1-i}$ and $J_i$ to $J'_i$. The three clusters are the set $\mathcal P$ of path words, the set $\mathcal L$ of left jump words and the set $\mathcal R$ of right jump words. There are $n=4k-2$ words in all.
+
+Let $q=1/(2N(N-1))$. The mixed chain proposes each of the $\binom N2$ transpositions with probability $2q$ and each of the $N(N-1)$ inserts with probability $q$. Let $P$ be its transition matrix. It is symmetric.
+
+We use two standard facts about a symmetric stochastic matrix. Its eigenvalues are real, $1=\lambda_1\ge\lambda_2\ge\dots\ge\lambda_n\ge-1$, with orthogonal eigenvectors, and the constant vector belongs to $\lambda_1$. For a function $f$ on the words, let $\bar f$ be its average and let
+\[
+  D(f)=\sum_{\{x,y\}}P(x,y)\bigl(f(x)-f(y)\bigr)^2 ,
+\]
+a sum over unordered pairs of words. Expanding the square gives $D(f)=\sum_x f(x)^2-\sum_{x,y}f(x)P(x,y)f(y)$, and $D$ does not change when a constant is added to $f$. So
+\begin{equation}\label{eq:rayleigh}
+  D(f)\;\ge\;(1-\lambda_2)\sum_x\bigl(f(x)-\bar f\bigr)^2 ,
+\end{equation}
+with equality when $f$ is an eigenvector for $\lambda_2$.
+
+\begin{lemma}[Moves]\label{lem:moves}
+Let $k\ge3$ and $1\le i\le k-1$.
+\begin{enumerate}
+\item[(a)] $P(x,y)\ge q$ for any two path words $x\ne y$, and $P(x,y)\ge 2q$ for any two jump words $x\ne y$ in the same cluster.
+\item[(b)] Four insert proposals take $J_i$ to a path word: one to $W_{2i}$, two to $W_{2i+1}$ and one to $W_{2i+2}$. One transposition takes $J_i$ to $W_1$, and one more takes $J_1$ to $W_3$. No other proposal takes $J_i$ to a path word. So $P(J_i,\mathcal P)=6q$ for $i\ge 2$ and $P(J_1,\mathcal P)=8q$.
+\item[(c)] The only proposals that can take $J_i$ to a right jump word are the insert that moves the first letter to the end and the insert that moves the last letter to the front. The first gives $J'_{k-i}$. The second gives $J'_{k-i-1}$ if $i\le k-2$, and a path word if $i=k-1$. So exactly $2k-3$ pairs $(x,y)$ with $x\in\mathcal L$ and $y\in\mathcal R$ have $P(x,y)>0$, and each has $P(x,y)=q$.
+\end{enumerate}
+By reversal the same statements hold with left and right exchanged and $W_j$ replaced by $W_{N+1-j}$.
+\end{lemma}
+
+\begin{proof}
+(a) Take $C$ out of a path word and what is left is $\alpha=A(BA)^{k-1}$. Putting $C$ back at any position gives a path word, so one insert joins any two path words. For $i<j$, the words $J_i$ and $J_j$ differ only at positions $2i+1$ and $2j+1$, where one has $C$ and the other has $B$. The transposition of these two positions joins them.
+
+(b) Write $J_i=(BA)^{i-1}B\,\underline{A}\,C\,\underline{A}\,(BA)^{k-1-i}$. In a path word $C$ is never between two $A$'s. So a proposal that leads to a path word must move $C$, move one of the two underlined $A$'s, or put a letter next to $C$.
+
+\emph{Transpositions.} Suppose $C$ is traded with the letter at position $p$. That letter lands between the two $A$'s, so it is a $B$. In $J_i$ every $B$ other than the first has an $A$ on each side, and after the trade these two $A$'s have $C$ between them. The result is then a jump word. So $p=1$, and the result is $C\alpha=W_1$. Now suppose an underlined $A$ is traded with a $B$ at position $j$. The neighbors of that $B$ are $A$'s. After the trade an $A$ sits at $j$, so every neighbor of $j$ must be the other traded position. So $j=1$ and the underlined $A$ is at position 2. This happens only for $i=1$, and it takes $J_1=BACA\cdots$ to $ABCA\cdots=W_3$.
+
+\emph{Inserts.} Taking $C$ out leaves $AA$, and only $C$ can separate them, so $C$ cannot move. A letter put next to $C$ must be a $B$. Taking a $B$ out of $J_i$ leaves $AA$ unless it is the first letter. The first $B$ can go just after $C$, which gives $W_{2i}$, or just before $C$, which gives $W_{2i+1}$. Next take out the first underlined $A$. What is left is $(BA)^{i-1}B\,C\,A(BA)^{k-1-i}$. The $A$ must go where neither neighbor is an $A$. Apart from its old place, the only such place is the front, which gives $W_{2i+1}$. Last, take out the second underlined $A$. What is left is $(BA)^{i}C(BA)^{k-1-i}$, and again the only new place is the front, which gives $W_{2i+2}$. That makes four inserts. Adding up, $P(J_i,\mathcal P)=2q+4q$, plus $2q$ more when $i=1$.
+
+(c) A left jump word starts with $B$ and ends with $A$. A right jump word starts with $A$ and ends with $B$. A proposal that changes both the first and the last letter is the transposition of positions 1 and $N$ or an insert between positions 1 and $N$. The transposition puts an $A$ at position 1, next to the $A$ at position 2. Moving the first $B$ of $J_i$ to the end gives $A(BA)^{i-1}C(AB)^{k-i}=J'_{k-i}$. Moving the last $A$ to the front gives $A(BA)^{i}C(AB)^{k-1-i}$. This is $J'_{k-i-1}$ if $i\le k-2$ and the path word $W_N$ if $i=k-1$. Each of these is a single insert proposal. The count is $2(k-1)-1=2k-3$.
+\end{proof}
+
+\begin{lemma}[The clusters are sticky]\label{lem:sticky}
+For $k\ge3$, $1-\lambda_2\le 5/(N(N-1))$.
+\end{lemma}
+
+\begin{proof}
+Let $f$ be $1$ on $\mathcal L$, $-1$ on $\mathcal R$ and $0$ on $\mathcal P$. Then $\bar f=0$ and $\sum_x f(x)^2=2(k-1)$. Only pairs in different clusters contribute to $D(f)$. By Lemma~\ref{lem:moves}(c) the pairs between $\mathcal L$ and $\mathcal R$ contribute $(2k-3)\cdot q\cdot 4$. By Lemma~\ref{lem:moves}(b) the pairs between $\mathcal L$ and $\mathcal P$ contribute $6q(k-2)+8q$, and by reversal so do the pairs between $\mathcal R$ and $\mathcal P$. In total
+\[
+  D(f)=(8k-12)q+(12k-8)q=20(k-1)q .
+\]
+By \eqref{eq:rayleigh}, $1-\lambda_2\le D(f)/\sum_xf(x)^2=10q=5/(N(N-1))$.
+\end{proof}
+
+\begin{proof}[\normalfont\bfseries Proof of the lower bound.]
+Let $g$ be an eigenvector for $\lambda_2$ and let $x$ be a word where $|g|$ is largest. Since $g$ is orthogonal to the constant vector, $\sum_y g(y)=0$. With $\pi(y)=1/n$,
+\[
+  \lambda_2^t\,|g(x)|=\Bigl|\sum_y P^t(x,y)\,g(y)\Bigr|=\Bigl|\sum_y\bigl(P^t(x,y)-\pi(y)\bigr)g(y)\Bigr|\le 2\Delta(t)\,|g(x)| .
+\]
+So $\lambda_2^t\le 2\Delta(t)$. Lemma~\ref{lem:sticky} gives $\lambda_2>0$. At $t=\tau(1/4)$ we get $\lambda_2^t\le 1/2$, so
+\[
+  \tau(1/4)\;\ge\;\frac{\ln 2}{\ln(1/\lambda_2)}\;\ge\;\frac{\lambda_2\ln 2}{1-\lambda_2}=\Bigl(\frac1{1-\lambda_2}-1\Bigr)\ln 2\;\ge\;\Bigl(\frac{N(N-1)}5-1\Bigr)\ln 2 .
+\]
+The second step uses $\ln(1/\lambda)\le(1-\lambda)/\lambda$, and the last uses Lemma~\ref{lem:sticky}.
+\end{proof}
+
+For the upper bound we need the reverse inequality: no function varies much across the words while having small $D$.
+
+\begin{lemma}[The clusters are no stickier]\label{lem:gap}
+For $k\ge 6$,
+\[
+  1-\lambda_2\;\ge\;\gamma:=\frac{k-5}{k+1}\cdot\frac{1}{k^2}=\frac{k-5}{k+1}\cdot\frac{4}{N^2}.
+\]
+\end{lemma}
+
+\begin{proof}
+Fix a function $f$. By \eqref{eq:rayleigh} it is enough to show $D(f)\ge\gamma\sum_x(f(x)-\bar f)^2$. We split $f$ into its cluster averages and what is left. Let $a_{\mathcal P},a_{\mathcal L},a_{\mathcal R}$ be the averages of $f$ over the three clusters, and let $g(x)=f(x)-a_K$ for $x$ in cluster $K$. Then
+\[
+  \sum_x\bigl(f(x)-\bar f\bigr)^2=G+M,\qquad G=\sum_x g(x)^2,\qquad M=\sum_K|K|\,(a_K-\bar f)^2 .
+\]
+Here $G$ measures how much $f$ varies inside the clusters and $M$ how much it varies between them. Pairs inside a cluster will pay for $G$, and pairs between clusters will pay for $M$.
+
+\emph{Inside a cluster.} For a cluster $K$ we have $\sum_{\{x,y\}\subseteq K}(f(x)-f(y))^2=|K|\sum_{x\in K}g(x)^2$, because $g$ sums to zero on $K$. By Lemma~\ref{lem:moves}(a), each pair in $\mathcal P$ has $P(x,y)\ge q$ and each pair in a jump cluster has $P(x,y)\ge 2q$. Since $|\mathcal P|=2k$ and $|\mathcal L|=|\mathcal R|=k-1$, the pairs inside clusters contribute at least
+\begin{equation}\label{eq:inside}
+  2kq\sum_{x\in\mathcal P}g(x)^2+2(k-1)q\sum_{x\notin\mathcal P}g(x)^2\;\ge\;2(k-1)q\,G .
+\end{equation}
+
+\emph{Between clusters.} We use only some of the pairs. Let $\mathcal B$ consist of the pairs joined by the four inserts of Lemma~\ref{lem:moves}(b), their mirror images, and the $2k-3$ pairs of Lemma~\ref{lem:moves}(c). Give a pair in $\mathcal B$ the weight $w(x,y)\le P(x,y)$ that these inserts alone account for: $q$, or $2q$ for the pairs $\{J_i,W_{2i+1}\}$ and their mirror images. Two totals matter. The weight between $\mathcal L$ and $\mathcal P$ is $4q(k-1)$, the same as between $\mathcal R$ and $\mathcal P$, and the weight between $\mathcal L$ and $\mathcal R$ is $q(2k-3)$. Also, every word has total weight at most $6q$. A jump word has $4q$ to path words and at most $2q$ to the other jump cluster. A path word $W_j$ has at most $2q$ to $\mathcal L$: if $j=2i+1$ it comes from $J_i$, and if $j=2i$ it comes from $J_i$ and $J_{i-1}$, with $q$ each. By reversal it has at most $2q$ to $\mathcal R$.
+
+For $x\in K$ and $y\in K'$ write $f(x)-f(y)=(a_K-a_{K'})+(g(x)-g(y))$. For any numbers $u,v$ and any $0<\varepsilon<1$ we have $(u+v)^2\ge(1-\varepsilon)u^2-(1/\varepsilon-1)v^2$. So the pairs in $\mathcal B$ contribute at least
+\begin{equation}\label{eq:between}
+  (1-\varepsilon)\sum_{\mathcal B}w(x,y)(a_K-a_{K'})^2\;-\;\Bigl(\frac1\varepsilon-1\Bigr)\sum_{\mathcal B}w(x,y)\bigl(g(x)-g(y)\bigr)^2 .
+\end{equation}
+In the second sum, $(g(x)-g(y))^2\le 2g(x)^2+2g(y)^2$, and each word has total weight at most $6q$. So the second sum is at most $12q\,G$.
+
+\emph{Three clusters.} The first sum in \eqref{eq:between} depends only on the three averages. Let $u=a_{\mathcal L}-a_{\mathcal P}$ and $v=a_{\mathcal R}-a_{\mathcal P}$. The totals above give
+\[
+  \sum_{\mathcal B}w(x,y)(a_K-a_{K'})^2=4q(k-1)(u^2+v^2)+q(2k-3)(u-v)^2=2q(k-1)(u+v)^2+q(4k-5)(u-v)^2 .
+\]
+On the other side, $\bar f-a_{\mathcal P}=(k-1)(u+v)/n$, so
+\[
+  M=(k-1)(u^2+v^2)-\frac{(k-1)^2}{n}(u+v)^2=\frac{k(k-1)}{2(2k-1)}(u+v)^2+\frac{k-1}{2}(u-v)^2 .
+\]
+Now $1/k^2=4q(2k-1)/k$. Multiplying $M$ by this gives $2q(k-1)(u+v)^2+q(4k-6+2/k)(u-v)^2$. The first coefficient matches and the second is smaller than $q(4k-5)$. So
+\begin{equation}\label{eq:three}
+  \sum_{\mathcal B}w(x,y)(a_K-a_{K'})^2\;\ge\;\frac{M}{k^2}.
+\end{equation}
+
+\emph{Putting it together.} Add \eqref{eq:inside} and \eqref{eq:between}, and use \eqref{eq:three}:
+\[
+  D(f)\;\ge\;(1-\varepsilon)\frac{M}{k^2}+\Bigl(2(k-1)-12\Bigl(\frac1\varepsilon-1\Bigr)\Bigr)q\,G .
+\]
+Take $\varepsilon=6/(k+1)$, which is less than 1 because $k\ge6$. Then $12(1/\varepsilon-1)=2k-10$ and the coefficient of $G$ is $8q$. Since $8q\ge 1/k^2\ge(1-\varepsilon)/k^2$, we get $D(f)\ge\frac{1-\varepsilon}{k^2}(M+G)$, and $(1-\varepsilon)/k^2=\gamma$.
+\end{proof}
+
+The eigenvalue bound controls how fast the chain forgets its start in a sum-of-squares sense. To turn it into a bound on variation distance without losing a factor of $\log N$, we first show that after about $N\log N$ steps the chain has already spread out over a cluster.
+
+\begin{lemma}[Spreading inside a cluster]\label{lem:spread}
+Let $k\ge3$ and $a=(k-1)/(N(N-1))$. Then $\lambda_n\ge-(1-a)$, and for every word $x$ and every $m\ge 0$,
+\[
+  P^m(x,x)\;\le\;(1-a)^m+\frac{1}{k-1}.
+\]
+\end{lemma}
+
+\begin{proof}
+Let $U$ be the matrix with $U(x,y)=1/|K|$ if $x$ and $y$ are in the same cluster $K$ and $U(x,y)=0$ otherwise. One step of $U$ replaces a word by a uniform word of its cluster. We claim $P(x,y)\ge a\,U(x,y)$ for all $x,y$. For $x\ne y$ in $\mathcal P$ this says $q\ge a/(2k)$, and for $x\ne y$ in a jump cluster it says $2q\ge a/(k-1)$. Both follow from Lemma~\ref{lem:moves}(a) and $a=2(k-1)q$. For $x=y$ it holds because a transposition of two $A$'s leaves the word unchanged, so $P(x,x)\ge 2q$.
+
+So $P=aU+(1-a)R$, where $R$ is again a symmetric stochastic matrix. The eigenvalues of $U$ are 0 and 1, and those of $R$ are at least $-1$. So $\lambda_n\ge-(1-a)$.
+
+For the second claim, think of each step as a coin flip: with probability $a$ the chain jumps to a uniform word of its cluster, and otherwise it takes a step of $R$. With probability $(1-a)^m$ none of the first $m$ steps is a uniform jump. Otherwise, look at the first one. Just after it, the chain is uniform on a cluster, so every word has probability at most $1/(k-1)$. The rows and the columns of $P$ sum to 1, so further steps of $P$ cannot push any word's probability above $1/(k-1)$. The two cases add up to the bound.
+\end{proof}
+
+\begin{proof}[\normalfont\bfseries Proof of the upper bound.]
+Let $k\ge6$. Start the chain at any word $x$ and let $\mu_t$ be its distribution at time $t$, as a vector. Let $\pi$ be the uniform vector and $|v|$ the Euclidean length of a vector $v$.
+
+\emph{A short first phase.} Since $P$ is symmetric, $|\mu_s|^2=\sum_yP^s(x,y)^2=P^{2s}(x,x)$, and so $|\mu_s-\pi|^2=P^{2s}(x,x)-1/n$. Take $s=\lceil\ln(2n)/(2a)\rceil$. Then $(1-a)^{2s}\le e^{-2as}\le 1/(2n)$, and Lemma~\ref{lem:spread} gives
+\[
+  n\,|\mu_s-\pi|^2\;\le\;\frac12+\frac{n}{k-1}-1=3.5+\frac{2}{k-1}\;\le\;4 .
+\]
+
+\emph{A long second phase.} The entries of $\mu_s-\pi$ sum to zero, and $\mu_{s+t}-\pi=P^t(\mu_s-\pi)$. On vectors whose entries sum to zero, $P$ shrinks length by a factor of at most $\max(\lambda_2,|\lambda_n|)$. By Lemma~\ref{lem:gap}, $\lambda_2\le 1-\gamma$. By Lemma~\ref{lem:spread}, $|\lambda_n|\le\max(\lambda_2,1-a)$, and $a\ge\gamma$ because $a\ge 1/(5k)$ and $\gamma\le1/k^2$. So the factor is at most $1-\gamma$. By the Cauchy--Schwarz inequality,
+\[
+  \tv{\mu_{s+t}-\pi}=\frac12\sum_y\bigl|\mu_{s+t}(y)-\pi(y)\bigr|\;\le\;\frac{\sqrt n}{2}\,|\mu_{s+t}-\pi|\;\le\;\frac{\sqrt n}{2}(1-\gamma)^t\,|\mu_s-\pi|\;\le\;e^{-\gamma t}.
+\]
+This is at most $1/4$ for $t=\lceil\ln 4/\gamma\rceil$. The start $x$ was arbitrary, so $\tau(1/4)\le s+t$.
+
+\emph{The formula.} We have $1/\gamma=\frac{k+1}{k-5}\cdot\frac{N^2}{4}$. Also $1/(2a)=k(2k-1)/(k-1)=N+1+1/(k-1)\le N+2$ and $2n<4N$. So
+\[
+  s+t\;\le\;\frac{\ln 4}{4}\cdot\frac{k+1}{k-5}\,N^2+(N+2)\ln(4N)+2 .
+\]
+Divide the right side by $N^2$. Each of the three terms then decreases as $k$ grows. At $k=11$ they are about $0.693$, $0.222$ and $0.004$, which sum to less than 1.
+\end{proof}
+
+\paragraph{What the proof does not give.} The constants do not meet. The upper bound loses in two places: Lemma~\ref{lem:gap} throws away the transpositions between $W_1$ and the left jump words, and the first phase is charged in full. Lemmas~\ref{lem:sticky} and~\ref{lem:gap} do pin down $\lambda_2$ well: for large $k$, $k^2(1-\lambda_2)$ lies between 1 and $1.25$, and the computed value is about $1.13$. For $3\le k\le5$ Lemma~\ref{lem:gap} says nothing, and the theorem's upper bound rests on the computed values.
+% ---------------------------------------------------------------- END PASTE
+
+\end{document}
