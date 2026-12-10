@@ -62,4 +62,4 @@ MIT
 
 ## Lean proofs
 
-`lean/` has machine-checked proofs of the counting recursion, Lemma 4, Lemma 9, Proposition 3 and Proposition 7. See `lean/README.md`.
+`lean/` has machine-checked proofs of the counting recursion, Lemma 4, Lemma 9, Proposition 3, Proposition 7, and the last step of Theorem 3. See `lean/README.md`.
