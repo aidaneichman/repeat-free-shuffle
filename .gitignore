@@ -1,6 +1,7 @@
 __pycache__/
-data/slices/
-data/artist_map.json
-logs/
+.lake/
 *.pdf
 *.png
+data/artist_map.json
+data/slices/
+logs/

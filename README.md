@@ -57,3 +57,7 @@ summary files in `results/` are the ones the paper's numbers come from.
 ## License
 
 MIT
+
+## Lean proofs
+
+`lean/` has machine-checked proofs of the counting recursion, Lemma 4, Lemma 9, Proposition 3 and Proposition 7. See `lean/README.md`.
