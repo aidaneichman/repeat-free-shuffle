@@ -52,6 +52,7 @@ summary files in `results/` are the ones the paper's numbers come from.
 | Reversal symmetry of the HS step | `check_reversal.py` |
 | Table 4 (the HIK bound) | `exp8_lll_bound.py`, `exp33_hik_product.py`, `exp19c_strict_certificate.py` |
 | Section 4 (Poisson distance bound) | `exp36_tv_bound.py` |
+| Section 6.3 (matched sweeps) | `exp37_matched_sweep.py` |
 | Uncertified playlists | `exp14_hs_above_cutoff.py` |
 | Figure 3, irreducibility checks | `exp3b_chains.py`, `check_connectivity.py`, `exp10_insert_reducible.py` |
 
