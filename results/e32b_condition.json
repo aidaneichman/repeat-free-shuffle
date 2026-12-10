@@ -1,0 +1,473 @@
+[
+ {
+  "pattern": [
+   3,
+   2,
+   1
+  ],
+  "method": "hs_random",
+  "cond": 6.834490053390819
+ },
+ {
+  "pattern": [
+   3,
+   2,
+   1
+  ],
+  "method": "hs_leftmost",
+  "cond": 7.199333086436473
+ },
+ {
+  "pattern": [
+   3,
+   2,
+   1
+  ],
+  "method": "local_fix",
+  "cond": 6.721132594363388
+ },
+ {
+  "pattern": [
+   2,
+   2,
+   2
+  ],
+  "method": "hs_random",
+  "cond": 3.081398424347517
+ },
+ {
+  "pattern": [
+   2,
+   2,
+   2
+  ],
+  "method": "hs_leftmost",
+  "cond": 3.111301126521074
+ },
+ {
+  "pattern": [
+   2,
+   2,
+   2
+  ],
+  "method": "local_fix",
+  "cond": 2.989455794128552
+ },
+ {
+  "pattern": [
+   3,
+   1,
+   1,
+   1
+  ],
+  "method": "hs_random",
+  "cond": 5.943241681328027
+ },
+ {
+  "pattern": [
+   3,
+   1,
+   1,
+   1
+  ],
+  "method": "hs_leftmost",
+  "cond": 5.954303938820353
+ },
+ {
+  "pattern": [
+   3,
+   1,
+   1,
+   1
+  ],
+  "method": "local_fix",
+  "cond": 6.073963386034343
+ },
+ {
+  "pattern": [
+   3,
+   2,
+   2
+  ],
+  "method": "hs_random",
+  "cond": 5.53808314739617
+ },
+ {
+  "pattern": [
+   3,
+   2,
+   2
+  ],
+  "method": "hs_leftmost",
+  "cond": 5.720202882196315
+ },
+ {
+  "pattern": [
+   3,
+   2,
+   2
+  ],
+  "method": "local_fix",
+  "cond": 5.4829112398640305
+ },
+ {
+  "pattern": [
+   3,
+   3,
+   1
+  ],
+  "method": "hs_random",
+  "cond": 8.30714208594345
+ },
+ {
+  "pattern": [
+   3,
+   3,
+   1
+  ],
+  "method": "hs_leftmost",
+  "cond": 9.13658291042932
+ },
+ {
+  "pattern": [
+   3,
+   3,
+   1
+  ],
+  "method": "local_fix",
+  "cond": 6.849001341963705
+ },
+ {
+  "pattern": [
+   4,
+   2,
+   1
+  ],
+  "method": "hs_random",
+  "cond": 32.389755905217136
+ },
+ {
+  "pattern": [
+   4,
+   2,
+   1
+  ],
+  "method": "hs_leftmost",
+  "cond": 37.10152975939176
+ },
+ {
+  "pattern": [
+   4,
+   2,
+   1
+  ],
+  "method": "local_fix",
+  "cond": 34.62611388121299
+ },
+ {
+  "pattern": [
+   2,
+   2,
+   2,
+   1
+  ],
+  "method": "hs_random",
+  "cond": 2.6828254071225768
+ },
+ {
+  "pattern": [
+   2,
+   2,
+   2,
+   1
+  ],
+  "method": "hs_leftmost",
+  "cond": 2.730882916917626
+ },
+ {
+  "pattern": [
+   2,
+   2,
+   2,
+   1
+  ],
+  "method": "local_fix",
+  "cond": 2.512528192681687
+ },
+ {
+  "pattern": [
+   4,
+   2,
+   1,
+   1
+  ],
+  "method": "hs_random",
+  "cond": 14.569252731431623
+ },
+ {
+  "pattern": [
+   4,
+   2,
+   1,
+   1
+  ],
+  "method": "hs_leftmost",
+  "cond": 15.741800903744068
+ },
+ {
+  "pattern": [
+   4,
+   2,
+   1,
+   1
+  ],
+  "method": "local_fix",
+  "cond": 14.756963964281477
+ },
+ {
+  "pattern": [
+   3,
+   3,
+   2
+  ],
+  "method": "hs_random",
+  "cond": 6.878435561093409
+ },
+ {
+  "pattern": [
+   3,
+   3,
+   2
+  ],
+  "method": "hs_leftmost",
+  "cond": 7.322700663194141
+ },
+ {
+  "pattern": [
+   3,
+   3,
+   2
+  ],
+  "method": "local_fix",
+  "cond": 6.035380531163332
+ },
+ {
+  "pattern": [
+   4,
+   3,
+   1
+  ],
+  "method": "hs_random",
+  "cond": 17.78704363148498
+ },
+ {
+  "pattern": [
+   4,
+   3,
+   1
+  ],
+  "method": "hs_leftmost",
+  "cond": 21.15901411500127
+ },
+ {
+  "pattern": [
+   4,
+   3,
+   1
+  ],
+  "method": "local_fix",
+  "cond": 15.822906277497212
+ },
+ {
+  "pattern": [
+   5,
+   2,
+   2
+  ],
+  "method": "hs_random",
+  "cond": 78.52495917830473
+ },
+ {
+  "pattern": [
+   5,
+   2,
+   2
+  ],
+  "method": "hs_leftmost",
+  "cond": 99.02496871643366
+ },
+ {
+  "pattern": [
+   5,
+   2,
+   2
+  ],
+  "method": "local_fix",
+  "cond": 85.72521681121822
+ },
+ {
+  "pattern": [
+   3,
+   2,
+   2,
+   1
+  ],
+  "method": "hs_random",
+  "cond": 4.369350987493691
+ },
+ {
+  "pattern": [
+   3,
+   2,
+   2,
+   1
+  ],
+  "method": "hs_leftmost",
+  "cond": 4.553058074789307
+ },
+ {
+  "pattern": [
+   3,
+   2,
+   2,
+   1
+  ],
+  "method": "local_fix",
+  "cond": 4.1425208518893495
+ },
+ {
+  "pattern": [
+   4,
+   3,
+   2
+  ],
+  "method": "hs_random",
+  "cond": 12.584578724548681
+ },
+ {
+  "pattern": [
+   4,
+   3,
+   2
+  ],
+  "method": "hs_leftmost",
+  "cond": 14.17747373339039
+ },
+ {
+  "pattern": [
+   4,
+   3,
+   2
+  ],
+  "method": "local_fix",
+  "cond": 12.07278980371213
+ },
+ {
+  "pattern": [
+   3,
+   3,
+   3
+  ],
+  "method": "hs_random",
+  "cond": 7.742304636339273
+ },
+ {
+  "pattern": [
+   3,
+   3,
+   3
+  ],
+  "method": "hs_leftmost",
+  "cond": 8.19654346395274
+ },
+ {
+  "pattern": [
+   3,
+   3,
+   3
+  ],
+  "method": "local_fix",
+  "cond": 5.968865366619072
+ },
+ {
+  "pattern": [
+   5,
+   4,
+   1
+  ],
+  "method": "hs_random",
+  "cond": 42.28286739946318
+ },
+ {
+  "pattern": [
+   5,
+   4,
+   1
+  ],
+  "method": "hs_leftmost",
+  "cond": 58.02445412460464
+ },
+ {
+  "pattern": [
+   5,
+   4,
+   1
+  ],
+  "method": "local_fix",
+  "cond": 35.61246566106894
+ },
+ {
+  "pattern": [
+   4,
+   4,
+   2
+  ],
+  "method": "hs_random",
+  "cond": 15.34757016211452
+ },
+ {
+  "pattern": [
+   4,
+   4,
+   2
+  ],
+  "method": "hs_leftmost",
+  "cond": 18.34424744331053
+ },
+ {
+  "pattern": [
+   4,
+   4,
+   2
+  ],
+  "method": "local_fix",
+  "cond": 13.54675854238858
+ },
+ {
+  "pattern": [
+   5,
+   3,
+   2
+  ],
+  "method": "hs_random",
+  "cond": 35.94030517036121
+ },
+ {
+  "pattern": [
+   5,
+   3,
+   2
+  ],
+  "method": "hs_leftmost",
+  "cond": 43.56600347366926
+ },
+ {
+  "pattern": [
+   5,
+   3,
+   2
+  ],
+  "method": "local_fix",
+  "cond": 36.37734249140654
+ }
+]

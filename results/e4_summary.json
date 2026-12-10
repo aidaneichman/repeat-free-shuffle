@@ -1,0 +1,52 @@
+{
+ "playlists": 20000,
+ "spotify_mean_repeat_rate": 0.079436,
+ "spotify_frac_playlists_repeat_gt_half": 0.06615,
+ "spotify_frac_playlists_never_repeat": 0.67015,
+ "rejection_expected_tries_quantiles(50,90,99,max)": [
+  3.516271023150546,
+  850.4861682994964,
+  1337225507134.9207,
+  9.620781211836403e+45
+ ],
+ "hs_steps_quantiles(50,90,99,max)": [
+  1.0,
+  13.0,
+  21377.329999999787,
+  200000.0
+ ],
+ "localfix_steps_quantiles(50,90,99,max)": [
+  1.0,
+  11.0,
+  764.4199999999328,
+  200000.0
+ ],
+ "hs_frac_hit_cap": 0.0074,
+ "localfix_frac_hit_cap": 0.00365,
+ "hs_hit_cap_max_share_min": 0.31521739130434784,
+ "hs_steps_over_lambda_median": 1.4359365228267666,
+ "lambda_0_1": {
+  "n": 8882,
+  "spotify_repeat": 0.002400360279216393,
+  "median_hs_steps": 0.0,
+  "median_expected_rejection_tries": 1.5579876447463121
+ },
+ "lambda_1_3": {
+  "n": 6604,
+  "spotify_repeat": 0.041308298001211385,
+  "median_hs_steps": 2.0,
+  "median_expected_rejection_tries": 5.867220405605982
+ },
+ "lambda_3_8": {
+  "n": 3287,
+  "spotify_repeat": 0.19413142683297838,
+  "median_hs_steps": 7.0,
+  "median_expected_rejection_tries": 147.41609394622694
+ },
+ "lambda_8_1e+09": {
+  "n": 1227,
+  "spotify_repeat": 0.535036674816626,
+  "median_hs_steps": 57.0,
+  "median_expected_rejection_tries": 3579064.1265126714
+ }
+}

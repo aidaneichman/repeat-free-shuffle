@@ -1,0 +1,2 @@
+(2,2,1) random: 30 words, 12 repeat-free, TV = 4057/68514 = 0.059214
+(2,2,1) leftmost: 30 words, 12 repeat-free, TV = 92447/1568694 = 0.058932

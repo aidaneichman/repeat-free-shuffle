@@ -1,0 +1,50 @@
+{
+ "pattern": [
+  2,
+  2,
+  1,
+  1,
+  1,
+  1
+ ],
+ "N": 8,
+ "P_E": 0.25,
+ "p_bad_event": 0.017857142857142856,
+ "n_bad_events": 28,
+ "weights_by_position_repeated_artist": [
+  0.031867528807060064,
+  0.03408976393124985,
+  0.03425340063973045,
+  0.03426461168678732,
+  0.03425340063973045,
+  0.03408976393124985,
+  0.031867528807060064
+ ],
+ "weights_equal_across_repeated_artists": true,
+ "max_weight": 0.03426461168678732,
+ "min_weight": 0.031867528807060064,
+ "n_clash_set": 15,
+ "B_E_clash": 0.4162458912730222,
+ "B_E_code_set": 0.42994724757049096,
+ "fair": 0.2708333333333333,
+ "hs_random_first_exact": 0.2739745178873506,
+ "hs_random_tv_exact": 0.014203539446429655,
+ "artist_words": 10080,
+ "repeat_free_words": 5760,
+ "hs_leftmost_first_exact": 0.27292342432000694,
+ "hs_leftmost_tv_exact": 0.018484919485165653,
+ "hs_random_first_sim": 0.27336,
+ "hs_random_first_sim_se": 0.000996579927552226,
+ "sim_runs": 200000,
+ "sim_z_vs_exact": -0.6166267956650316,
+ "top_songs": {
+  "N": 100,
+  "top": 9,
+  "lambda": 2.4,
+  "clash_own": 3081,
+  "clash_other": 504,
+  "four_n_N": 3600,
+  "three_lambda_N": 719.9999999999999,
+  "e_p_dplus1": 0.9846220845307209
+ }
+}

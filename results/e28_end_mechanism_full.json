@@ -1,0 +1,115 @@
+{
+ "per_band": {
+  "1-3|local_fix": {
+   "repaired_runs": 96694,
+   "kept": {
+    "share_of_end_slots": 0.9648892382154012,
+    "top_rate": 0.13004426628366864,
+    "excess_points_per_repaired_run": -1.7816363418723755
+   },
+   "repeat_song_in": {
+    "share_of_end_slots": 0.02444825945767059,
+    "top_rate": 0.619077834179357,
+    "excess_points_per_repaired_run": 1.0125432767081306
+   },
+   "other_song_in": {
+    "share_of_end_slots": 0.010662502326928247,
+    "top_rate": 0.05916585838991271,
+    "excess_points_per_repaired_run": -0.15099026651285344
+   }
+  },
+  "1-3|hs": {
+   "repaired_runs": 96289,
+   "kept": {
+    "share_of_end_slots": 0.933076467716977,
+    "top_rate": 0.12981801992320108,
+    "excess_points_per_repaired_run": -1.5888247919059626
+   },
+   "repeat_song_in": {
+    "share_of_end_slots": 0.04654218031135436,
+    "top_rate": 0.6070512105321879,
+    "excess_points_per_repaired_run": 1.8794631012766365
+   },
+   "other_song_in": {
+    "share_of_end_slots": 0.020381351971668623,
+    "top_rate": 0.1505732484076433,
+    "excess_points_per_repaired_run": -0.09935046559324268
+   }
+  },
+  "3-8|local_fix": {
+   "repaired_runs": 118638,
+   "kept": {
+    "share_of_end_slots": 0.9644886124176065,
+    "top_rate": 0.2676338212803146,
+    "excess_points_per_repaired_run": -2.4056914708725494
+   },
+   "repeat_song_in": {
+    "share_of_end_slots": 0.024975134442590065,
+    "top_rate": 0.7828214647316909,
+    "excess_points_per_repaired_run": 1.093755512342863
+   },
+   "other_song_in": {
+    "share_of_end_slots": 0.010536253139803435,
+    "top_rate": 0.0644,
+    "excess_points_per_repaired_run": -0.2882429755997599
+   }
+  },
+  "3-8|hs": {
+   "repaired_runs": 118602,
+   "kept": {
+    "share_of_end_slots": 0.9357683681556803,
+    "top_rate": 0.29566423989043467,
+    "excess_points_per_repaired_run": 0.4068628353001731
+   },
+   "repeat_song_in": {
+    "share_of_end_slots": 0.04359117046930069,
+    "top_rate": 0.7459381044487428,
+    "excess_points_per_repaired_run": 1.7733756519677033
+   },
+   "other_song_in": {
+    "share_of_end_slots": 0.02064046137501897,
+    "top_rate": 0.28165849673202614,
+    "excess_points_per_repaired_run": -0.11690884923171545
+   }
+  },
+  "8-1000000000.0|local_fix": {
+   "repaired_runs": 119998,
+   "kept": {
+    "share_of_end_slots": 0.9757912631877198,
+    "top_rate": 0.36159719197560913,
+    "excess_points_per_repaired_run": -1.786262579841532
+   },
+   "repeat_song_in": {
+    "share_of_end_slots": 0.01722112035200587,
+    "top_rate": 0.7362690539559642,
+    "excess_points_per_repaired_run": 0.5735008345401932
+   },
+   "other_song_in": {
+    "share_of_end_slots": 0.006987616460274338,
+    "top_rate": 0.09123434704830054,
+    "excess_points_per_repaired_run": -0.2160015566148253
+   }
+  },
+  "8-1000000000.0|hs": {
+   "repaired_runs": 116890,
+   "kept": {
+    "share_of_end_slots": 0.956104029429378,
+    "top_rate": 0.4147764385866015,
+    "excess_points_per_repaired_run": 4.0176217197908946
+   },
+   "repeat_song_in": {
+    "share_of_end_slots": 0.02976302506630165,
+    "top_rate": 0.6750503018108652,
+    "excess_points_per_repaired_run": 0.8323571472152538
+   },
+   "other_song_in": {
+    "share_of_end_slots": 0.014132945504320302,
+    "top_rate": 0.34382566585956414,
+    "excess_points_per_repaired_run": -0.07085144612892251
+   }
+  }
+ },
+ "PER": 30,
+ "RUNS": 4000,
+ "CAP": 20000
+}

@@ -1,0 +1,110 @@
+{
+ "1-3|hs_random": {
+  "ends": {
+   "mean_excess_pts": 0.1313124999999999,
+   "se_sim_pts": 0.04752301819075661,
+   "sd_between_playlists_pts": 0.31643300690958565
+  },
+  "next": {
+   "mean_excess_pts": 0.07418750000000027,
+   "se_sim_pts": 0.04485143277012678,
+   "sd_between_playlists_pts": 0.19631945427032974
+  },
+  "middle": {
+   "mean_excess_pts": -0.02362613888763538,
+   "se_sim_pts": 0.017736404162949533,
+   "sd_between_playlists_pts": 0.08687608605301259
+  },
+  "playlists": 20
+ },
+ "1-3|local_fix": {
+  "ends": {
+   "mean_excess_pts": -0.7773125,
+   "se_sim_pts": 0.046890005179071576,
+   "sd_between_playlists_pts": 0.7514289320801433
+  },
+  "next": {
+   "mean_excess_pts": 0.3121875000000003,
+   "se_sim_pts": 0.04503394443329057,
+   "sd_between_playlists_pts": 0.49321162770554
+  },
+  "middle": {
+   "mean_excess_pts": 0.01857985560775613,
+   "se_sim_pts": 0.017756199837715772,
+   "sd_between_playlists_pts": 0.04951842170098816
+  },
+  "playlists": 20
+ },
+ "3-8|hs_random": {
+  "ends": {
+   "mean_excess_pts": 2.0155000000000003,
+   "se_sim_pts": 0.06152802829697439,
+   "sd_between_playlists_pts": 1.6749978102892218
+  },
+  "next": {
+   "mean_excess_pts": -0.18443750000000037,
+   "se_sim_pts": 0.05573134263591676,
+   "sd_between_playlists_pts": 0.5866989885154058
+  },
+  "middle": {
+   "mean_excess_pts": -0.09346481538551506,
+   "se_sim_pts": 0.01927185604722069,
+   "sd_between_playlists_pts": 0.08082772800697854
+  },
+  "playlists": 20
+ },
+ "3-8|local_fix": {
+  "ends": {
+   "mean_excess_pts": -1.8328750000000007,
+   "se_sim_pts": 0.06049044005128129,
+   "sd_between_playlists_pts": 0.9959019731537734
+  },
+  "next": {
+   "mean_excess_pts": 1.6099374999999998,
+   "se_sim_pts": 0.05667816629376632,
+   "sd_between_playlists_pts": 1.4114883122989639
+  },
+  "middle": {
+   "mean_excess_pts": 0.04401259340183948,
+   "se_sim_pts": 0.019296223910270385,
+   "sd_between_playlists_pts": 0.051479264264946624
+  },
+  "playlists": 20
+ },
+ "8-1000000000.0|hs_random": {
+  "ends": {
+   "mean_excess_pts": 4.853062499999999,
+   "se_sim_pts": 0.06507978664032628,
+   "sd_between_playlists_pts": 2.7916396413820186
+  },
+  "next": {
+   "mean_excess_pts": -1.5300625,
+   "se_sim_pts": 0.05840771151905011,
+   "sd_between_playlists_pts": 1.4136556447991033
+  },
+  "middle": {
+   "mean_excess_pts": -0.09914652160197449,
+   "se_sim_pts": 0.016659186551759016,
+   "sd_between_playlists_pts": 0.06409448066703329
+  },
+  "playlists": 20
+ },
+ "8-1000000000.0|local_fix": {
+  "ends": {
+   "mean_excess_pts": -1.5594375000000005,
+   "se_sim_pts": 0.06463787924922886,
+   "sd_between_playlists_pts": 1.4767929265343334
+  },
+  "next": {
+   "mean_excess_pts": 2.5635625,
+   "se_sim_pts": 0.0603867859844619,
+   "sd_between_playlists_pts": 2.221313262693881
+  },
+  "middle": {
+   "mean_excess_pts": -0.00031133895347493223,
+   "se_sim_pts": 0.01666867559219793,
+   "sd_between_playlists_pts": 0.04718072481437784
+  },
+  "playlists": 20
+ }
+}

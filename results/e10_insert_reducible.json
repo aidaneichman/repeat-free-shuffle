@@ -1,0 +1,940 @@
+{
+ "NMAX": 9,
+ "patterns": 67,
+ "reducible": 7,
+ "reducible_patterns": [
+  [
+   3,
+   1,
+   1
+  ],
+  [
+   4,
+   2,
+   1
+  ],
+  [
+   4,
+   1,
+   1,
+   1
+  ],
+  [
+   5,
+   3,
+   1
+  ],
+  [
+   5,
+   2,
+   2
+  ],
+  [
+   5,
+   2,
+   1,
+   1
+  ],
+  [
+   5,
+   1,
+   1,
+   1,
+   1
+  ]
+ ],
+ "half_patterns": 11,
+ "half_with_one_word": 4,
+ "reducible_iff_half_and_multi": true,
+ "rows": [
+  {
+   "c": [
+    1,
+    1
+   ],
+   "N": 2,
+   "states": 2,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    2,
+    1
+   ],
+   "N": 3,
+   "states": 1,
+   "components": 1,
+   "reducible": false,
+   "half": true
+  },
+  {
+   "c": [
+    1,
+    1,
+    1
+   ],
+   "N": 3,
+   "states": 6,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    2,
+    2
+   ],
+   "N": 4,
+   "states": 2,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    2,
+    1,
+    1
+   ],
+   "N": 4,
+   "states": 6,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "N": 4,
+   "states": 24,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    3,
+    2
+   ],
+   "N": 5,
+   "states": 1,
+   "components": 1,
+   "reducible": false,
+   "half": true
+  },
+  {
+   "c": [
+    3,
+    1,
+    1
+   ],
+   "N": 5,
+   "states": 2,
+   "components": 2,
+   "reducible": true,
+   "half": true
+  },
+  {
+   "c": [
+    2,
+    2,
+    1
+   ],
+   "N": 5,
+   "states": 12,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "N": 5,
+   "states": 36,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "N": 5,
+   "states": 120,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    3,
+    3
+   ],
+   "N": 6,
+   "states": 2,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    3,
+    2,
+    1
+   ],
+   "N": 6,
+   "states": 10,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    3,
+    1,
+    1,
+    1
+   ],
+   "N": 6,
+   "states": 24,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    2,
+    2,
+    2
+   ],
+   "N": 6,
+   "states": 30,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    2,
+    2,
+    1,
+    1
+   ],
+   "N": 6,
+   "states": 84,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "N": 6,
+   "states": 240,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "N": 6,
+   "states": 720,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    4,
+    3
+   ],
+   "N": 7,
+   "states": 1,
+   "components": 1,
+   "reducible": false,
+   "half": true
+  },
+  {
+   "c": [
+    4,
+    2,
+    1
+   ],
+   "N": 7,
+   "states": 3,
+   "components": 3,
+   "reducible": true,
+   "half": true
+  },
+  {
+   "c": [
+    4,
+    1,
+    1,
+    1
+   ],
+   "N": 7,
+   "states": 6,
+   "components": 6,
+   "reducible": true,
+   "half": true
+  },
+  {
+   "c": [
+    3,
+    3,
+    1
+   ],
+   "N": 7,
+   "states": 18,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    3,
+    2,
+    2
+   ],
+   "N": 7,
+   "states": 38,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    3,
+    2,
+    1,
+    1
+   ],
+   "N": 7,
+   "states": 96,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    3,
+    1,
+    1,
+    1,
+    1
+   ],
+   "N": 7,
+   "states": 240,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    2,
+    2,
+    2,
+    1
+   ],
+   "N": 7,
+   "states": 246,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "N": 7,
+   "states": 660,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "N": 7,
+   "states": 1800,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "N": 7,
+   "states": 5040,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    4,
+    4
+   ],
+   "N": 8,
+   "states": 2,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    4,
+    3,
+    1
+   ],
+   "N": 8,
+   "states": 14,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    4,
+    2,
+    2
+   ],
+   "N": 8,
+   "states": 24,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    4,
+    2,
+    1,
+    1
+   ],
+   "N": 8,
+   "states": 54,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    4,
+    1,
+    1,
+    1,
+    1
+   ],
+   "N": 8,
+   "states": 120,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    3,
+    3,
+    2
+   ],
+   "N": 8,
+   "states": 74,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    3,
+    3,
+    1,
+    1
+   ],
+   "N": 8,
+   "states": 184,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    3,
+    2,
+    2,
+    1
+   ],
+   "N": 8,
+   "states": 384,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    3,
+    2,
+    1,
+    1,
+    1
+   ],
+   "N": 8,
+   "states": 960,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    3,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "N": 8,
+   "states": 2400,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "N": 8,
+   "states": 864,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    2,
+    2,
+    2,
+    1,
+    1
+   ],
+   "N": 8,
+   "states": 2220,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    2,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "N": 8,
+   "states": 5760,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "N": 8,
+   "states": 15120,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "N": 8,
+   "states": 40320,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    5,
+    4
+   ],
+   "N": 9,
+   "states": 1,
+   "components": 1,
+   "reducible": false,
+   "half": true
+  },
+  {
+   "c": [
+    5,
+    3,
+    1
+   ],
+   "N": 9,
+   "states": 4,
+   "components": 4,
+   "reducible": true,
+   "half": true
+  },
+  {
+   "c": [
+    5,
+    2,
+    2
+   ],
+   "N": 9,
+   "states": 6,
+   "components": 6,
+   "reducible": true,
+   "half": true
+  },
+  {
+   "c": [
+    5,
+    2,
+    1,
+    1
+   ],
+   "N": 9,
+   "states": 12,
+   "components": 12,
+   "reducible": true,
+   "half": true
+  },
+  {
+   "c": [
+    5,
+    1,
+    1,
+    1,
+    1
+   ],
+   "N": 9,
+   "states": 24,
+   "components": 24,
+   "reducible": true,
+   "half": true
+  },
+  {
+   "c": [
+    4,
+    4,
+    1
+   ],
+   "N": 9,
+   "states": 24,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    4,
+    3,
+    2
+   ],
+   "N": 9,
+   "states": 79,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    4,
+    3,
+    1,
+    1
+   ],
+   "N": 9,
+   "states": 186,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    4,
+    2,
+    2,
+    1
+   ],
+   "N": 9,
+   "states": 336,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    4,
+    2,
+    1,
+    1,
+    1
+   ],
+   "N": 9,
+   "states": 780,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    4,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "N": 9,
+   "states": 1800,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    3,
+    3,
+    3
+   ],
+   "N": 9,
+   "states": 174,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    3,
+    3,
+    2,
+    1
+   ],
+   "N": 9,
+   "states": 836,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    3,
+    3,
+    1,
+    1,
+    1
+   ],
+   "N": 9,
+   "states": 2040,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    3,
+    2,
+    2,
+    2
+   ],
+   "N": 9,
+   "states": 1686,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    3,
+    2,
+    2,
+    1,
+    1
+   ],
+   "N": 9,
+   "states": 4140,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    3,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "N": 9,
+   "states": 10200,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "N": 9,
+   "states": 25200,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "N": 9,
+   "states": 8760,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    2,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "N": 9,
+   "states": 21960,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "N": 9,
+   "states": 55440,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "N": 9,
+   "states": 141120,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  },
+  {
+   "c": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "N": 9,
+   "states": 362880,
+   "components": 1,
+   "reducible": false,
+   "half": false
+  }
+ ]
+}

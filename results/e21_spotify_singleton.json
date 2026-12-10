@@ -1,0 +1,14 @@
+{
+ "R": 200000,
+ "fair": 0.09593917177117774,
+ "as_in_paper": {
+  "p_top_first": 0.041355,
+  "se": 0.0004452233370736534,
+  "repeat_rate": 6e-05
+ },
+ "no_singleton_jitter": {
+  "p_top_first": 0.08002,
+  "se": 0.0006066992648751109,
+  "repeat_rate": 1.5e-05
+ }
+}

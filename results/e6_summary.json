@@ -1,0 +1,176 @@
+{
+ "1-3|hs_random": {
+  "playlists": 100,
+  "mean_excess_end_share": 0.003470139595823271,
+  "se": 7.927414280972581e-05,
+  "z": 43.773915085431035,
+  "frac_positive": 0.92,
+  "mean_exact_p_first": 0.16178976040417672,
+  "fragility_shift_sd_mean": 0.004975170532733612,
+  "fragility_shift_frac_positive": 0.58,
+  "fragility_shift_sd_q10_q90": [
+   -0.04150892659756984,
+   0.047427333756381064
+  ]
+ },
+ "1-3|hs_leftmost": {
+  "playlists": 100,
+  "mean_excess_end_share": 0.0037943895958232714,
+  "se": 7.927414280972581e-05,
+  "z": 47.86415168096594,
+  "frac_positive": 0.88,
+  "mean_exact_p_first": 0.16178976040417672,
+  "fragility_shift_sd_mean": 0.0016271334388031538,
+  "fragility_shift_frac_positive": 0.49,
+  "fragility_shift_sd_q10_q90": [
+   -0.028753548509384018,
+   0.03667872854936434
+  ]
+ },
+ "1-3|local_fix": {
+  "playlists": 100,
+  "mean_excess_end_share": -0.007889310404176729,
+  "se": 7.927414280972581e-05,
+  "z": -99.51934041232954,
+  "frac_positive": 0.0,
+  "mean_exact_p_first": 0.16178976040417672,
+  "fragility_shift_sd_mean": 0.0771770831802465,
+  "fragility_shift_frac_positive": 0.91,
+  "fragility_shift_sd_q10_q90": [
+   0.002037717279516627,
+   0.16725424904593844
+  ]
+ },
+ "1-3|spotify_2014": {
+  "playlists": 100,
+  "mean_excess_end_share": -0.050191910404176726,
+  "se": 7.927414280972581e-05,
+  "z": -633.1435273245098,
+  "frac_positive": 0.0,
+  "mean_exact_p_first": 0.16178976040417672
+ },
+ "1-3|exact": {
+  "playlists": 100,
+  "mean_excess_end_share": 0.00015523959582326905,
+  "se": 0.0005605528395350791,
+  "z": 0.2769401649129533,
+  "frac_positive": 0.57,
+  "mean_exact_p_first": 0.16178976040417672
+ },
+ "3-8|hs_random": {
+  "playlists": 100,
+  "mean_excess_end_share": 0.01697743464233543,
+  "se": 9.60772107503788e-05,
+  "z": 176.7061565353415,
+  "frac_positive": 1.0,
+  "mean_exact_p_first": 0.2751538153576646,
+  "fragility_shift_sd_mean": 0.023537535962813192,
+  "fragility_shift_frac_positive": 0.67,
+  "fragility_shift_sd_q10_q90": [
+   -0.024255356510663087,
+   0.0747942346318647
+  ]
+ },
+ "3-8|hs_leftmost": {
+  "playlists": 100,
+  "mean_excess_end_share": 0.01963488464233543,
+  "se": 9.60772107503788e-05,
+  "z": 204.36568140336044,
+  "frac_positive": 0.99,
+  "mean_exact_p_first": 0.2751538153576646,
+  "fragility_shift_sd_mean": 0.013041590276434464,
+  "fragility_shift_frac_positive": 0.57,
+  "fragility_shift_sd_q10_q90": [
+   -0.030240938149427937,
+   0.06666410309530423
+  ]
+ },
+ "3-8|local_fix": {
+  "playlists": 100,
+  "mean_excess_end_share": -0.014813615357664572,
+  "se": 9.60772107503788e-05,
+  "z": -154.1844860187739,
+  "frac_positive": 0.02,
+  "mean_exact_p_first": 0.2751538153576646,
+  "fragility_shift_sd_mean": 0.24366913718033817,
+  "fragility_shift_frac_positive": 0.99,
+  "fragility_shift_sd_q10_q90": [
+   0.07786637036494508,
+   0.41426849830183404
+  ]
+ },
+ "3-8|spotify_2014": {
+  "playlists": 100,
+  "mean_excess_end_share": -0.08533891535766458,
+  "se": 9.60772107503788e-05,
+  "z": -888.2326484205113,
+  "frac_positive": 0.0,
+  "mean_exact_p_first": 0.2751538153576646
+ },
+ "3-8|exact": {
+  "playlists": 100,
+  "mean_excess_end_share": 0.0006886846423354305,
+  "se": 0.0006793684723908192,
+  "z": 1.0137129854022016,
+  "frac_positive": 0.54,
+  "mean_exact_p_first": 0.2751538153576646
+ },
+ "8-1000000000.0|hs_random": {
+  "playlists": 100,
+  "mean_excess_end_share": 0.041481863952429074,
+  "se": 0.00012350895703342846,
+  "z": 335.8611792114944,
+  "frac_positive": 1.0,
+  "mean_exact_p_first": 0.3615221235959204,
+  "fragility_shift_sd_mean": 0.01859185494733638,
+  "fragility_shift_frac_positive": 0.65,
+  "fragility_shift_sd_q10_q90": [
+   -0.06166092737755551,
+   0.10076434053052093
+  ]
+ },
+ "8-1000000000.0|hs_leftmost": {
+  "playlists": 100,
+  "mean_excess_end_share": 0.046226600327332064,
+  "se": 0.0001333044984039659,
+  "z": 346.77449659085767,
+  "frac_positive": 1.0,
+  "mean_exact_p_first": 0.3615221235959204,
+  "fragility_shift_sd_mean": -0.02397237158851169,
+  "fragility_shift_frac_positive": 0.36,
+  "fragility_shift_sd_q10_q90": [
+   -0.1099598567075763,
+   0.052032789026910685
+  ]
+ },
+ "8-1000000000.0|local_fix": {
+  "playlists": 100,
+  "mean_excess_end_share": -0.011805023595920418,
+  "se": 0.00010337168502220664,
+  "z": -114.19977911150839,
+  "frac_positive": 0.16,
+  "mean_exact_p_first": 0.3615221235959204,
+  "fragility_shift_sd_mean": 0.5526615645454296,
+  "fragility_shift_frac_positive": 1.0,
+  "fragility_shift_sd_q10_q90": [
+   0.22064912821579236,
+   0.8912916232261461
+  ]
+ },
+ "8-1000000000.0|spotify_2014": {
+  "playlists": 100,
+  "mean_excess_end_share": -0.1231097735959204,
+  "se": 0.00010337168502220664,
+  "z": -1190.9428928189916,
+  "frac_positive": 0.0,
+  "mean_exact_p_first": 0.3615221235959204
+ },
+ "8-1000000000.0|exact": {
+  "playlists": 100,
+  "mean_excess_end_share": -0.00012212359592041978,
+  "se": 0.0007309481946188221,
+  "z": -0.16707558322119573,
+  "frac_positive": 0.5,
+  "mean_exact_p_first": 0.3615221235959204
+ }
+}

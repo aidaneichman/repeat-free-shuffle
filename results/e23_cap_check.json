@@ -1,0 +1,36 @@
+{
+ "bins": {
+  "0-3%": {
+   "n": 156,
+   "cert_default": 156,
+   "cert_nocap": 156
+  },
+  "3-6%": {
+   "n": 2256,
+   "cert_default": 2256,
+   "cert_nocap": 2256
+  },
+  "6-9%": {
+   "n": 3301,
+   "cert_default": 3292,
+   "cert_nocap": 3292
+  },
+  "9-12%": {
+   "n": 2831,
+   "cert_default": 2049,
+   "cert_nocap": 2049
+  },
+  "12-15%": {
+   "n": 1976,
+   "cert_default": 670,
+   "cert_nocap": 670
+  },
+  ">=15%": {
+   "n": 5814,
+   "cert_default": 653,
+   "cert_nocap": 653
+  }
+ },
+ "newly_certified": [],
+ "runtime_s": 16.788187980651855
+}

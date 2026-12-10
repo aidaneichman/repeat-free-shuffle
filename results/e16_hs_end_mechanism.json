@@ -1,0 +1,259 @@
+{
+ "patterns": [
+  {
+   "c": [
+    3,
+    2,
+    1
+   ],
+   "N": 6,
+   "words": 60,
+   "repeat_free": 10,
+   "fair_end_share": 0.7,
+   "hs_end_share": 0.7068040905155905,
+   "excess_end_share": 0.0068040905155905,
+   "p_start_bad": 0.8333333333333334,
+   "excess_by_fixed_repeat": {
+    "other|end": 0.0005057240783967556,
+    "other|interior": 0.005649954675171533,
+    "top|end": -0.0017357220864108287,
+    "top|interior": 0.0023841338484331892
+   },
+   "excess_by_end_source": {
+    "kept": -0.03369677254954005,
+    "repeat_song_moved_in": 0.060421361464060415,
+    "other_song_moved_in": -0.01992049839892969
+   },
+   "end_slots_mass": {
+    "kept": 0.43162939945231243,
+    "repeat_song_moved_in": 0.3048361552118551,
+    "other_song_moved_in": 0.096867778669166
+   },
+   "top_rate_at_end_given": {
+    "kept": 0.6219312387147453,
+    "repeat_song_moved_in": 0.8982093017216694,
+    "other_song_moved_in": 0.49435371934186256
+   },
+   "tv": 0.04051796742358859
+  },
+  {
+   "c": [
+    3,
+    2,
+    2
+   ],
+   "N": 7,
+   "words": 210,
+   "repeat_free": 38,
+   "fair_end_share": 0.5263157894736842,
+   "hs_end_share": 0.5403790759634177,
+   "excess_end_share": 0.01406328648973354,
+   "p_start_bad": 0.8190476190476191,
+   "excess_by_fixed_repeat": {
+    "other|end": 0.0011616335373016567,
+    "other|interior": 0.005415220894307157,
+    "top|end": 0.003563664160503875,
+    "top|interior": 0.00392276789762117
+   },
+   "excess_by_end_source": {
+    "kept": -0.020524054606429035,
+    "repeat_song_moved_in": 0.045732879935920144,
+    "other_song_moved_in": -0.011145538839757468
+   },
+   "end_slots_mass": {
+    "kept": 0.49043155979228426,
+    "repeat_song_moved_in": 0.2395095662387181,
+    "other_song_moved_in": 0.08910649301661873
+   },
+   "top_rate_at_end_given": {
+    "kept": 0.484466821566475,
+    "repeat_song_moved_in": 0.7172596446779417,
+    "other_song_moved_in": 0.4012346818861725
+   },
+   "tv": 0.040776712586422376
+  },
+  {
+   "c": [
+    4,
+    3,
+    1
+   ],
+   "N": 8,
+   "words": 280,
+   "repeat_free": 14,
+   "fair_end_share": 0.7142857142857143,
+   "hs_end_share": 0.7261953669971328,
+   "excess_end_share": 0.011909652711418528,
+   "p_start_bad": 0.95,
+   "excess_by_fixed_repeat": {
+    "other|end": 0.0007894522799574174,
+    "other|interior": 0.010133819617403799,
+    "top|end": -0.0026374374861952692,
+    "top|interior": 0.003623818300253391
+   },
+   "excess_by_end_source": {
+    "kept": -0.014337083752096287,
+    "repeat_song_moved_in": 0.038781811469255106,
+    "other_song_moved_in": -0.012535075005739624
+   },
+   "end_slots_mass": {
+    "kept": 0.5911467777188004,
+    "repeat_song_moved_in": 0.2633046189358186,
+    "other_song_moved_in": 0.09554860334538366
+   },
+   "top_rate_at_end_given": {
+    "kept": 0.6900327126751421,
+    "repeat_song_moved_in": 0.8615744767312685,
+    "other_song_moved_in": 0.5830951519241835
+   },
+   "tv": 0.04614967917717712
+  },
+  {
+   "c": [
+    4,
+    3,
+    2
+   ],
+   "N": 9,
+   "words": 1260,
+   "repeat_free": 79,
+   "fair_end_share": 0.569620253164557,
+   "hs_end_share": 0.5904422624929211,
+   "excess_end_share": 0.02082200932836409,
+   "p_start_bad": 0.9373015873015873,
+   "excess_by_fixed_repeat": {
+    "other|end": 0.0007907140066475063,
+    "other|interior": 0.010095723783781915,
+    "top|end": 0.000980026960985744,
+    "top|interior": 0.00895554457694903
+   },
+   "excess_by_end_source": {
+    "kept": -0.007573706419996871,
+    "repeat_song_moved_in": 0.037926626169821696,
+    "other_song_moved_in": -0.009530910421458762
+   },
+   "end_slots_mass": {
+    "kept": 0.6249651944770667,
+    "repeat_song_moved_in": 0.2239942427380897,
+    "other_song_moved_in": 0.08834215008642947
+   },
+   "top_rate_at_end_given": {
+    "kept": 0.5575016480215444,
+    "repeat_song_moved_in": 0.7389399004296293,
+    "other_song_moved_in": 0.461733922436429
+   },
+   "tv": 0.0495961997020395
+  },
+  {
+   "c": [
+    5,
+    3,
+    2
+   ],
+   "N": 10,
+   "words": 2520,
+   "repeat_free": 44,
+   "fair_end_share": 0.7727272727272727,
+   "hs_end_share": 0.7945330151607822,
+   "excess_end_share": 0.021805742433509523,
+   "p_start_bad": 0.9825396825396825,
+   "excess_by_fixed_repeat": {
+    "other|end": 0.0005388943286580104,
+    "other|interior": 0.008752579952390538,
+    "top|end": -0.0010907558730334122,
+    "top|interior": 0.013605024025494924
+   },
+   "excess_by_end_source": {
+    "kept": -0.0025560855444340357,
+    "repeat_song_moved_in": 0.035353436222425254,
+    "other_song_moved_in": -0.010991608244481343
+   },
+   "end_slots_mass": {
+    "kept": 0.6579097036080563,
+    "repeat_song_moved_in": 0.24148597089020993,
+    "other_song_moved_in": 0.08314400804140469
+   },
+   "top_rate_at_end_given": {
+    "kept": 0.7688421110851614,
+    "repeat_song_moved_in": 0.9191268175625235,
+    "other_song_moved_in": 0.6405276289597076
+   },
+   "tv": 0.04361807776024212
+  },
+  {
+   "c": [
+    4,
+    2,
+    1,
+    1
+   ],
+   "N": 8,
+   "words": 840,
+   "repeat_free": 54,
+   "fair_end_share": 0.7777777777777778,
+   "hs_end_share": 0.7906631809520369,
+   "excess_end_share": 0.012885403174259125,
+   "p_start_bad": 0.9357142857142858,
+   "excess_by_fixed_repeat": {
+    "other|end": 0.0002507162986138549,
+    "other|interior": 0.0035773313175068216,
+    "top|end": -0.0015688971202413129,
+    "top|interior": 0.010626252678381269
+   },
+   "excess_by_end_source": {
+    "kept": -0.025715642489955958,
+    "repeat_song_moved_in": 0.05683805724009865,
+    "other_song_moved_in": -0.018237011575882936
+   },
+   "end_slots_mass": {
+    "kept": 0.5405039900594999,
+    "repeat_song_moved_in": 0.29902602966743147,
+    "other_song_moved_in": 0.0961842659873504
+   },
+   "top_rate_at_end_given": {
+    "kept": 0.7302006220807007,
+    "repeat_song_moved_in": 0.9678550673813361,
+    "other_song_moved_in": 0.5881728419946102
+   },
+   "tv": 0.0329053363877963
+  },
+  {
+   "c": [
+    3,
+    2,
+    2,
+    1
+   ],
+   "N": 8,
+   "words": 1680,
+   "repeat_free": 384,
+   "fair_end_share": 0.453125,
+   "hs_end_share": 0.4648343839751111,
+   "excess_end_share": 0.01170938397511112,
+   "p_start_bad": 0.7714285714285715,
+   "excess_by_fixed_repeat": {
+    "other|end": -0.0003186608938331118,
+    "other|interior": 0.006343760401874001,
+    "top|end": 0.001943198354119334,
+    "top|interior": 0.003741086112951283
+   },
+   "excess_by_end_source": {
+    "kept": -0.027200723564929367,
+    "repeat_song_moved_in": 0.04850606175448595,
+    "other_song_moved_in": -0.009595954214445146
+   },
+   "end_slots_mass": {
+    "kept": 0.49366373768945127,
+    "repeat_song_moved_in": 0.20026190957284404,
+    "other_song_moved_in": 0.07750292416628703
+   },
+   "top_rate_at_end_given": {
+    "kept": 0.39802530057253316,
+    "repeat_song_moved_in": 0.6953381190996124,
+    "other_song_moved_in": 0.3293109075941837
+   },
+   "tv": 0.03083919435283811
+  }
+ ],
+ "exact_check_321_abs_diff": 1.1882855810441129e-16
+}

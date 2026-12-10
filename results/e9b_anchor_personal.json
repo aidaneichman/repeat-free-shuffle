@@ -1,0 +1,58 @@
+{
+ "liked_songs": {
+  "criterion_holds": true,
+  "P_E_uniform_perm": 0.041666666666666664,
+  "B_song": 0.021852237960474644,
+  "B_E": 0.04370447592094929,
+  "max_x": 0.00046822554147029336,
+  "n_product": 102,
+  "x_median_product": 0.00046822554147029336,
+  "x_mean_product": 0.00046801860223166303,
+  "n_bad_events": 470,
+  "n_clash_set": 101,
+  "n_code_set": 102,
+  "clash_set_inside_code_set": true,
+  "B_E_clash_set": 0.04368408914790938,
+  "x_median_all_bad_events": 0.00046822554147029336,
+  "p_bad_event": 0.0004432624113475177
+ },
+ "top_songs_2025": {
+  "criterion_holds": true,
+  "P_E_uniform_perm": 0.09,
+  "B_song": 0.014255266437940879,
+  "B_E": 0.1282973979414679,
+  "max_x": 0.00020243732950874145,
+  "n_product": 1808,
+  "x_median_product": 0.00020243732950874145,
+  "x_mean_product": 0.00019607643528939914,
+  "n_bad_events": 23760,
+  "n_clash_set": 1800,
+  "n_code_set": 1808,
+  "clash_set_inside_code_set": true,
+  "B_E_clash_set": 0.1280963414389147,
+  "x_median_all_bad_events": 0.0001750768617146142,
+  "p_bad_event": 0.00010101010101010101
+ },
+ "all_time_top_songs": {
+  "criterion_holds": true,
+  "P_E_uniform_perm": 0.08333333333333333,
+  "B_song": 0.011205408433792974,
+  "B_E": 0.11205408433792974,
+  "max_x": 0.00012555316262907352,
+  "n_product": 2412,
+  "x_median_product": 0.00012555316262907352,
+  "x_mean_product": 0.0001227673013181736,
+  "n_bad_events": 34272,
+  "n_clash_set": 2403,
+  "n_code_set": 2412,
+  "clash_set_inside_code_set": true,
+  "B_E_clash_set": 0.11193074905821691,
+  "x_median_all_bad_events": 0.00011372215741637642,
+  "p_bad_event": 7.002801120448179e-05
+ },
+ "tiny_criterion_holds": {
+  "(2, 1, 1)": false,
+  "(2, 2, 1)": false,
+  "(3, 2, 1)": false
+ }
+}

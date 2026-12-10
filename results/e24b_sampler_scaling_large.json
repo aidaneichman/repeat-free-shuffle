@@ -1,0 +1,62 @@
+[
+ {
+  "target": 2000,
+  "base": 0,
+  "N": 1973,
+  "artists": 178,
+  "top": 49,
+  "order": "decreasing",
+  "table_s": 19.47258945798967,
+  "draw_s": 0.20006674999604002,
+  "table_MB": 143.013549,
+  "digits_count": 4164
+ },
+ {
+  "target": 2000,
+  "base": 1,
+  "N": 1988,
+  "artists": 102,
+  "top": 220,
+  "order": "decreasing",
+  "table_s": 31.15014691700344,
+  "draw_s": 0.200382749986602,
+  "table_MB": 92.517259,
+  "digits_count": 3551
+ },
+ {
+  "target": 2000,
+  "base": 2,
+  "N": 1979,
+  "artists": 93,
+  "top": 114,
+  "order": "decreasing",
+  "table_s": 36.29722550002043,
+  "draw_s": 0.21226008399389684,
+  "table_MB": 80.457838,
+  "digits_count": 3552
+ },
+ {
+  "target": 2000,
+  "base": 3,
+  "N": 1997,
+  "artists": 30,
+  "top": 514,
+  "order": "decreasing",
+  "table_s": 326.379117458011,
+  "draw_s": 0.6161982089979574,
+  "table_MB": 23.829129,
+  "digits_count": 1984
+ },
+ {
+  "target": 2000,
+  "base": 4,
+  "N": 1998,
+  "artists": 72,
+  "top": 216,
+  "order": "decreasing",
+  "table_s": 46.08038858301006,
+  "draw_s": 0.20870758302044123,
+  "table_MB": 54.675253,
+  "digits_count": 3393
+ }
+]

@@ -1,0 +1,24 @@
+{
+ "playlists": 100000,
+ "playlists_N_ge_10": 96398,
+ "median_N": 52.0,
+ "median_artists": 31.0,
+ "median_P_some_repeat": 0.7408303344523033,
+ "frac_P_some_repeat_gt_half": 0.6907923400900433,
+ "frac_P_no_repeat_lt_1pct": 0.1873275379157244,
+ "frac_infeasible": 0.03394261291728044,
+ "frac_user_order_has_repeat": 0.8750907695180398,
+ "frac_expected_rejection_tries_gt_1000": 0.12823917508662006,
+ "poisson_over_exact_ratio_quantiles(10,50,90)": [
+  1.004769581457231,
+  1.0396024934063484,
+  1.2528264181777387
+ ],
+ "poisson_median_abs_log_ratio": 0.038838422210898636,
+ "frac_poisson_overestimates": 0.9546484659730965,
+ "mc_check_zscores_mean_sd_maxabs": [
+  0.04762504864886191,
+  1.0179371512128437,
+  3.346634836174395
+ ]
+}

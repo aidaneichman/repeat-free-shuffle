@@ -1,0 +1,7 @@
+{
+ "subset": "all feasible dataset playlists with at least 150 songs",
+ "n": 9736,
+ "median_digits": 282.0,
+ "min": 30,
+ "max": 475
+}

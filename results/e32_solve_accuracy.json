@@ -1,0 +1,587 @@
+[
+ {
+  "pattern": [
+   3,
+   2,
+   1
+  ],
+  "method": "hs_random",
+  "words": 60,
+  "tv_float": 0.040517967423588604,
+  "max_prob_err": 1.3877787807814457e-17,
+  "tv_exact": 0.04051796742358863,
+  "tv_err": 2.7755575615628914e-17
+ },
+ {
+  "pattern": [
+   3,
+   2,
+   1
+  ],
+  "method": "hs_leftmost",
+  "words": 60,
+  "tv_float": 0.05793356485109258,
+  "max_prob_err": 5.551115123125783e-17,
+  "tv_exact": 0.0579335648510926,
+  "tv_err": 2.0816681711721685e-17
+ },
+ {
+  "pattern": [
+   3,
+   2,
+   1
+  ],
+  "method": "local_fix",
+  "words": 60,
+  "tv_float": 0.04116387632356829,
+  "max_prob_err": 5.551115123125783e-17,
+  "tv_exact": 0.041163876323568334,
+  "tv_err": 4.163336342344337e-17
+ },
+ {
+  "pattern": [
+   2,
+   2,
+   2
+  ],
+  "method": "hs_random",
+  "words": 90,
+  "tv_float": 0.028022759601706946,
+  "max_prob_err": 1.3877787807814457e-17,
+  "tv_exact": 0.02802275960170697,
+  "tv_err": 2.42861286636753e-17
+ },
+ {
+  "pattern": [
+   2,
+   2,
+   2
+  ],
+  "method": "hs_leftmost",
+  "words": 90,
+  "tv_float": 0.028022759601706974,
+  "max_prob_err": 1.3877787807814457e-17,
+  "tv_exact": 0.02802275960170697,
+  "tv_err": 3.469446951953614e-18
+ },
+ {
+  "pattern": [
+   2,
+   2,
+   2
+  ],
+  "method": "local_fix",
+  "words": 90,
+  "tv_float": 0.06483516483516476,
+  "max_prob_err": 2.0816681711721685e-17,
+  "tv_exact": 0.06483516483516484,
+  "tv_err": 8.326672684688674e-17
+ },
+ {
+  "pattern": [
+   3,
+   1,
+   1,
+   1
+  ],
+  "method": "hs_random",
+  "words": 120,
+  "tv_float": 0.009561475651011939,
+  "max_prob_err": 1.3877787807814457e-17,
+  "tv_exact": 0.009561475651011953,
+  "tv_err": 1.3877787807814457e-17
+ },
+ {
+  "pattern": [
+   3,
+   1,
+   1,
+   1
+  ],
+  "method": "hs_leftmost",
+  "words": 120,
+  "tv_float": 0.010014622332271409,
+  "max_prob_err": 2.7755575615628914e-17,
+  "tv_exact": 0.010014622332271374,
+  "tv_err": 3.469446951953614e-17
+ },
+ {
+  "pattern": [
+   3,
+   1,
+   1,
+   1
+  ],
+  "method": "local_fix",
+  "words": 120,
+  "tv_float": 0.051063133791298634,
+  "max_prob_err": 2.0816681711721685e-17,
+  "tv_exact": 0.05106313379129866,
+  "tv_err": 2.7755575615628914e-17
+ },
+ {
+  "pattern": [
+   3,
+   2,
+   2
+  ],
+  "method": "hs_random",
+  "words": 210,
+  "tv_float": 0.04077671258642235,
+  "max_prob_err": 1.734723475976807e-17,
+  "tv_exact": 0.04077671258642233,
+  "tv_err": 2.0816681711721685e-17
+ },
+ {
+  "pattern": [
+   3,
+   2,
+   2
+  ],
+  "method": "hs_leftmost",
+  "words": 210,
+  "tv_float": 0.042423663195705175,
+  "max_prob_err": 2.42861286636753e-17,
+  "tv_exact": 0.042423663195705195,
+  "tv_err": 2.0816681711721685e-17
+ },
+ {
+  "pattern": [
+   3,
+   2,
+   2
+  ],
+  "method": "local_fix",
+  "words": 210,
+  "tv_float": 0.04772471246329395,
+  "max_prob_err": 1.734723475976807e-17,
+  "tv_exact": 0.04772471246329393,
+  "tv_err": 1.3877787807814457e-17
+ },
+ {
+  "pattern": [
+   3,
+   3,
+   1
+  ],
+  "method": "hs_random",
+  "words": 140,
+  "tv_float": 0.0597592285323093,
+  "max_prob_err": 6.938893903907228e-17,
+  "tv_exact": 0.059759228532309264,
+  "tv_err": 3.469446951953614e-17
+ },
+ {
+  "pattern": [
+   3,
+   3,
+   1
+  ],
+  "method": "hs_leftmost",
+  "words": 140,
+  "tv_float": 0.08431448361180328,
+  "max_prob_err": 8.326672684688674e-17,
+  "tv_exact": 0.08431448361180335,
+  "tv_err": 6.938893903907228e-17
+ },
+ {
+  "pattern": [
+   3,
+   3,
+   1
+  ],
+  "method": "local_fix",
+  "words": 140,
+  "tv_float": 0.07164494201708571,
+  "max_prob_err": 9.71445146547012e-17,
+  "tv_exact": 0.07164494201708574,
+  "tv_err": 2.7755575615628914e-17
+ },
+ {
+  "pattern": [
+   4,
+   2,
+   1
+  ],
+  "method": "hs_random",
+  "words": 105,
+  "tv_float": 0.008454686451503102,
+  "max_prob_err": 3.885780586188048e-16,
+  "tv_exact": 0.00845468645150309,
+  "tv_err": 1.214306433183765e-17
+ },
+ {
+  "pattern": [
+   4,
+   2,
+   1
+  ],
+  "method": "hs_leftmost",
+  "words": 105,
+  "tv_float": 0.05841424480570917,
+  "max_prob_err": 1.1657341758564144e-15,
+  "tv_exact": 0.05841424480570984,
+  "tv_err": 6.730727086790012e-16
+ },
+ {
+  "pattern": [
+   4,
+   2,
+   1
+  ],
+  "method": "local_fix",
+  "words": 105,
+  "tv_float": 0.005095101119536288,
+  "max_prob_err": 1.4988010832439613e-15,
+  "tv_exact": 0.0050951011195355675,
+  "tv_err": 7.207776042683633e-16
+ },
+ {
+  "pattern": [
+   2,
+   2,
+   2,
+   1
+  ],
+  "method": "hs_random",
+  "words": 630,
+  "tv_float": 0.025722304649020027
+ },
+ {
+  "pattern": [
+   2,
+   2,
+   2,
+   1
+  ],
+  "method": "hs_leftmost",
+  "words": 630,
+  "tv_float": 0.0306719610675919
+ },
+ {
+  "pattern": [
+   2,
+   2,
+   2,
+   1
+  ],
+  "method": "local_fix",
+  "words": 630,
+  "tv_float": 0.04901449837124477
+ },
+ {
+  "pattern": [
+   4,
+   2,
+   1,
+   1
+  ],
+  "method": "hs_random",
+  "words": 840,
+  "tv_float": 0.03290533638779623
+ },
+ {
+  "pattern": [
+   4,
+   2,
+   1,
+   1
+  ],
+  "method": "hs_leftmost",
+  "words": 840,
+  "tv_float": 0.05359844478526772
+ },
+ {
+  "pattern": [
+   4,
+   2,
+   1,
+   1
+  ],
+  "method": "local_fix",
+  "words": 840,
+  "tv_float": 0.033361601843738826
+ },
+ {
+  "pattern": [
+   3,
+   3,
+   2
+  ],
+  "method": "hs_random",
+  "words": 560,
+  "tv_float": 0.046916118533797686
+ },
+ {
+  "pattern": [
+   3,
+   3,
+   2
+  ],
+  "method": "hs_leftmost",
+  "words": 560,
+  "tv_float": 0.05550271064534604
+ },
+ {
+  "pattern": [
+   3,
+   3,
+   2
+  ],
+  "method": "local_fix",
+  "words": 560,
+  "tv_float": 0.05204958482956142
+ },
+ {
+  "pattern": [
+   4,
+   3,
+   1
+  ],
+  "method": "hs_random",
+  "words": 280,
+  "tv_float": 0.04614967917717724,
+  "max_prob_err": 1.8041124150158794e-16,
+  "tv_exact": 0.04614967917717744,
+  "tv_err": 2.0122792321330962e-16
+ },
+ {
+  "pattern": [
+   4,
+   3,
+   1
+  ],
+  "method": "hs_leftmost",
+  "words": 280,
+  "tv_float": 0.09578206095311259,
+  "max_prob_err": 3.608224830031759e-16,
+  "tv_exact": 0.09578206095311315,
+  "tv_err": 5.551115123125783e-16
+ },
+ {
+  "pattern": [
+   4,
+   3,
+   1
+  ],
+  "method": "local_fix",
+  "words": 280,
+  "tv_float": 0.04886057419215516,
+  "max_prob_err": 8.326672684688674e-17,
+  "tv_exact": 0.048860574192155205,
+  "tv_err": 4.85722573273506e-17
+ },
+ {
+  "pattern": [
+   5,
+   2,
+   2
+  ],
+  "method": "hs_random",
+  "words": 756,
+  "tv_float": 0.006634418762638955
+ },
+ {
+  "pattern": [
+   5,
+   2,
+   2
+  ],
+  "method": "hs_leftmost",
+  "words": 756,
+  "tv_float": 0.001553001711412011
+ },
+ {
+  "pattern": [
+   5,
+   2,
+   2
+  ],
+  "method": "local_fix",
+  "words": 756,
+  "tv_float": 0.004172921843714594
+ },
+ {
+  "pattern": [
+   3,
+   2,
+   2,
+   1
+  ],
+  "method": "hs_random",
+  "words": 1680,
+  "tv_float": 0.030839194352838117
+ },
+ {
+  "pattern": [
+   3,
+   2,
+   2,
+   1
+  ],
+  "method": "hs_leftmost",
+  "words": 1680,
+  "tv_float": 0.040887050833139225
+ },
+ {
+  "pattern": [
+   3,
+   2,
+   2,
+   1
+  ],
+  "method": "local_fix",
+  "words": 1680,
+  "tv_float": 0.046063314826339574
+ },
+ {
+  "pattern": [
+   4,
+   3,
+   2
+  ],
+  "method": "hs_random",
+  "words": 1260,
+  "tv_float": 0.04959619970203946
+ },
+ {
+  "pattern": [
+   4,
+   3,
+   2
+  ],
+  "method": "hs_leftmost",
+  "words": 1260,
+  "tv_float": 0.061543333402633627
+ },
+ {
+  "pattern": [
+   4,
+   3,
+   2
+  ],
+  "method": "local_fix",
+  "words": 1260,
+  "tv_float": 0.047766792459429094
+ },
+ {
+  "pattern": [
+   3,
+   3,
+   3
+  ],
+  "method": "hs_random",
+  "words": 1680,
+  "tv_float": 0.03444415880653192
+ },
+ {
+  "pattern": [
+   3,
+   3,
+   3
+  ],
+  "method": "hs_leftmost",
+  "words": 1680,
+  "tv_float": 0.04089098032636608
+ },
+ {
+  "pattern": [
+   3,
+   3,
+   3
+  ],
+  "method": "local_fix",
+  "words": 1680,
+  "tv_float": 0.047821695333103056
+ },
+ {
+  "pattern": [
+   5,
+   4,
+   1
+  ],
+  "method": "hs_random",
+  "words": 1260,
+  "tv_float": 0.04337942461902333
+ },
+ {
+  "pattern": [
+   5,
+   4,
+   1
+  ],
+  "method": "hs_leftmost",
+  "words": 1260,
+  "tv_float": 0.11874071015383686
+ },
+ {
+  "pattern": [
+   5,
+   4,
+   1
+  ],
+  "method": "local_fix",
+  "words": 1260,
+  "tv_float": 0.047651284622368284
+ },
+ {
+  "pattern": [
+   4,
+   4,
+   2
+  ],
+  "method": "hs_random",
+  "words": 3150,
+  "tv_float": 0.061152528179181015
+ },
+ {
+  "pattern": [
+   4,
+   4,
+   2
+  ],
+  "method": "hs_leftmost",
+  "words": 3150,
+  "tv_float": 0.0823580114311403
+ },
+ {
+  "pattern": [
+   4,
+   4,
+   2
+  ],
+  "method": "local_fix",
+  "words": 3150,
+  "tv_float": 0.06178570843587409
+ },
+ {
+  "pattern": [
+   5,
+   3,
+   2
+  ],
+  "method": "hs_random",
+  "words": 2520,
+  "tv_float": 0.04361807776024214
+ },
+ {
+  "pattern": [
+   5,
+   3,
+   2
+  ],
+  "method": "hs_leftmost",
+  "words": 2520,
+  "tv_float": 0.060027698409002996
+ },
+ {
+  "pattern": [
+   5,
+   3,
+   2
+  ],
+  "method": "local_fix",
+  "words": 2520,
+  "tv_float": 0.03651144834209652
+ }
+]

@@ -1,0 +1,62 @@
+{
+ "1-3|j0": {
+  "mean_excess_pts": -0.33636604041767293,
+  "frac_below_fair": 0.76,
+  "mean_repeat_rate": 0.0420182
+ },
+ "1-3|j0.1": {
+  "mean_excess_pts": -5.004856040417673,
+  "frac_below_fair": 1.0,
+  "mean_repeat_rate": 0.045873699999999996
+ },
+ "1-3|j0.25": {
+  "mean_excess_pts": -10.017981040417673,
+  "frac_below_fair": 1.0,
+  "mean_repeat_rate": 0.0708957
+ },
+ "1-3|j0.1_no_single": {
+  "mean_excess_pts": -1.219736040417673,
+  "frac_below_fair": 1.0,
+  "mean_repeat_rate": 0.0443923
+ },
+ "3-8|j0": {
+  "mean_excess_pts": -1.4688315357664572,
+  "frac_below_fair": 0.94,
+  "mean_repeat_rate": 0.2498966
+ },
+ "3-8|j0.1": {
+  "mean_excess_pts": -8.529246535766458,
+  "frac_below_fair": 1.0,
+  "mean_repeat_rate": 0.2663218
+ },
+ "3-8|j0.25": {
+  "mean_excess_pts": -17.103806535766456,
+  "frac_below_fair": 1.0,
+  "mean_repeat_rate": 0.34610680000000005
+ },
+ "3-8|j0.1_no_single": {
+  "mean_excess_pts": -3.357051535766457,
+  "frac_below_fair": 1.0,
+  "mean_repeat_rate": 0.2610588
+ },
+ "8-1000000000.0|j0": {
+  "mean_excess_pts": -3.1902073595920415,
+  "frac_below_fair": 0.99,
+  "mean_repeat_rate": 0.5497426
+ },
+ "8-1000000000.0|j0.1": {
+  "mean_excess_pts": -12.303627359592042,
+  "frac_below_fair": 1.0,
+  "mean_repeat_rate": 0.5750011
+ },
+ "8-1000000000.0|j0.25": {
+  "mean_excess_pts": -22.158097359592045,
+  "frac_below_fair": 1.0,
+  "mean_repeat_rate": 0.6689830000000001
+ },
+ "8-1000000000.0|j0.1_no_single": {
+  "mean_excess_pts": -6.269947359592042,
+  "frac_below_fair": 1.0,
+  "mean_repeat_rate": 0.571989
+ }
+}

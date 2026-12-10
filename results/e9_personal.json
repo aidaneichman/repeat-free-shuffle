@@ -1,0 +1,190 @@
+{
+ "R": 200000,
+ "playlists": {
+  "liked_songs": {
+   "N": 48,
+   "artists": 43,
+   "top": 2,
+   "second": 2,
+   "lambda": 0.20833333333333334,
+   "p_norep": 0.8086432471492601,
+   "e_minus_lambda": 0.8119363461506349,
+   "p_repeat": 0.19135675285073994,
+   "expected_rejection_tries": 1.2366392763747633,
+   "p_top_first_uniform_perm": 0.041666666666666664,
+   "p_top_first_fair": 0.04239339981898316,
+   "table_ms": 0.14775000090594403,
+   "sample_ms_median": 0.32704200020816643,
+   "hs_random": {
+    "p_top_first": 0.042645,
+    "se": 0.0004518097164459835,
+    "z_vs_fair": 0.5568720013282965,
+    "repeat_rate": 0.0,
+    "ms_per_shuffle": 0.010760673539998607,
+    "steps_median": 0,
+    "steps_p99": 2,
+    "steps_max": 5
+   },
+   "local_fix": {
+    "p_top_first": 0.042445,
+    "se": 0.00045079608458259706,
+    "z_vs_fair": 0.11446457230128146,
+    "repeat_rate": 0.0,
+    "ms_per_shuffle": 0.010744106669999382,
+    "steps_median": 0,
+    "steps_p99": 2,
+    "steps_max": 5
+   },
+   "spotify_2014": {
+    "p_top_first": 0.027865,
+    "se": 0.00036802541878924613,
+    "z_vs_fair": -39.47662057359958,
+    "repeat_rate": 0.0,
+    "ms_per_shuffle": 0.01728101499999866
+   }
+  },
+  "top_songs_2025": {
+   "N": 100,
+   "artists": 52,
+   "top": 9,
+   "second": 8,
+   "lambda": 2.4,
+   "p_norep": 0.08140108322608179,
+   "e_minus_lambda": 0.09071795328941251,
+   "p_repeat": 0.9185989167739183,
+   "expected_rejection_tries": 12.284848805053606,
+   "p_top_first_uniform_perm": 0.09,
+   "p_top_first_fair": 0.09593917177117774,
+   "table_ms": 2.2613750006712507,
+   "sample_ms_median": 0.999708499875851,
+   "hs_random": {
+    "p_top_first": 0.0968,
+    "se": 0.0006611722922204166,
+    "z_vs_fair": 1.3019726309633137,
+    "repeat_rate": 0.0,
+    "ms_per_shuffle": 0.032356424170002354,
+    "steps_median": 3,
+    "steps_p99": 9,
+    "steps_max": 19
+   },
+   "local_fix": {
+    "p_top_first": 0.09299,
+    "se": 0.0006493953337528689,
+    "z_vs_fair": -4.541412014980781,
+    "repeat_rate": 0.0,
+    "ms_per_shuffle": 0.032130734164993555,
+    "steps_median": 3,
+    "steps_p99": 8,
+    "steps_max": 15
+   },
+   "spotify_2014": {
+    "p_top_first": 0.041355,
+    "se": 0.0004452233370736534,
+    "z_vs_fair": -122.59952977745158,
+    "repeat_rate": 6e-05,
+    "ms_per_shuffle": 0.033288231875003474
+   }
+  },
+  "all_time_top_songs": {
+   "N": 120,
+   "artists": 68,
+   "top": 10,
+   "second": 9,
+   "lambda": 2.4,
+   "p_norep": 0.0811795339074643,
+   "e_minus_lambda": 0.09071795328941251,
+   "p_repeat": 0.9188204660925356,
+   "expected_rejection_tries": 12.318375726816683,
+   "p_top_first_uniform_perm": 0.08333333333333333,
+   "p_top_first_fair": 0.08866577298316003,
+   "table_ms": 3.1620410009054467,
+   "sample_ms_median": 1.4118749995759572,
+   "hs_random": {
+    "p_top_first": 0.088395,
+    "se": 0.0006347492574828268,
+    "z_vs_fair": -0.4265825914217061,
+    "repeat_rate": 0.0,
+    "ms_per_shuffle": 0.03726833499999884,
+    "steps_median": 3,
+    "steps_p99": 9,
+    "steps_max": 18
+   },
+   "local_fix": {
+    "p_top_first": 0.08612,
+    "se": 0.0006273091167837432,
+    "z_vs_fair": -4.058243240927822,
+    "repeat_rate": 0.0,
+    "ms_per_shuffle": 0.036688521875003065,
+    "steps_median": 3,
+    "steps_p99": 8,
+    "steps_max": 15
+   },
+   "spotify_2014": {
+    "p_top_first": 0.02637,
+    "se": 0.00035829194171792364,
+    "z_vs_fair": -173.86875262800157,
+    "repeat_rate": 3.5e-05,
+    "ms_per_shuffle": 0.04072164166999755
+   }
+  }
+ },
+ "duo_plus_one": [
+  {
+   "c": [
+    10,
+    9,
+    1
+   ],
+   "N": 20,
+   "states": 38,
+   "swap": {
+    "irreducible": true,
+    "components": 1,
+    "tmix": 16728,
+    "tmix_lazy": 33455
+   },
+   "insert": {
+    "irreducible": true,
+    "components": 1,
+    "tmix": 149,
+    "tmix_lazy": 298
+   },
+   "mix": {
+    "irreducible": true,
+    "components": 1,
+    "tmix": 96,
+    "tmix_lazy": 193
+   },
+   "lower_bound": 1923.75
+  },
+  {
+   "c": [
+    9,
+    8,
+    1
+   ],
+   "N": 18,
+   "states": 34,
+   "swap": {
+    "irreducible": true,
+    "components": 1,
+    "tmix": 10633,
+    "tmix_lazy": 21266
+   },
+   "insert": {
+    "irreducible": true,
+    "components": 1,
+    "tmix": 121,
+    "tmix_lazy": 242
+   },
+   "mix": {
+    "irreducible": true,
+    "components": 1,
+    "tmix": 78,
+    "tmix_lazy": 157
+   },
+   "lower_bound": 1224.0
+  }
+ ],
+ "note": "(10,9,1) = Noah Kahan 10, Olivia Dean 9 (all-time) plus one song by a third artist; tmix is exact tau(1/4) from E3b."
+}

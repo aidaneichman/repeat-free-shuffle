@@ -1,0 +1,6 @@
+__pycache__/
+data/slices/
+data/artist_map.json
+logs/
+*.pdf
+*.png
