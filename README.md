@@ -11,10 +11,11 @@ songs with no two songs by the same artist next to each other. The code contains
   exact probabilities such as the chance that a fair shuffle starts with a given artist.
 - `shuffle/shuf.py`: rejection, local fix, the swapping algorithm of Harris and Srinivasan (random and
   leftmost rule), and our reconstruction of Spotify's 2014 shuffle.
-- `shuffle/chains.py`: the transposition, insert-only and mixed Markov chains on repeat-free words,
-  with exact mixing times on small patterns.
+- `shuffle/chains.py`: Markov chains on repeat-free words, used for one of the cleanups compared in
+  Section 6.2.
 - `shuffle/exp*.py`: one script per experiment in the paper. Each writes to `results/`.
-- `figures/`: the scripts for the three figures.
+- `figures/`: the scripts for the two plots, Figures 3 and 4. Figures 1 and 2 are drawn in the paper's
+  LaTeX source.
 
 ## Running
 
@@ -44,20 +45,16 @@ summary files in `results/` are the ones the paper's numbers come from.
 |---|---|
 | Table 1 (time per shuffle), cap counts | `exp18_matched_benchmark.py` |
 | Rejection tries before the table | `exp34_rejection_tries.py` |
-| Artist order, 1,000 and 2,000 songs | `exp24_sampler_scaling.py` |
-| Repeats in a uniform shuffle, the conjecture check | `exp1_real_stats.py`, `exp15_norepeat_bound_check.py` |
-| Small patterns, Figure 1, (2,2,1) exactly | `exp2b_exact_bias.py`, `exact_221.py`, `exp32_solve_accuracy.py` |
-| Table 2, Figure 2 (the ends) | `exp6_end_bias.py`, `exp35_cap_bounds.py`, `exp31_spotify_jitter.py` |
-| Table 3 (where the end songs come from) | `exp28_end_mechanism_full.py` |
+| Artist order on playlists scaled to about 1,000 songs | `exp24_sampler_scaling.py` |
+| Section 4.5 and Appendix D.2 (the Poisson bound checks) | `exp1_real_stats.py`, `exp15_norepeat_bound_check.py`, `exp36_tv_bound.py` |
+| Section 5.2, Figure 3, (2,2,1) exactly | `exp2b_exact_bias.py`, `exact_221.py`, `exp32_solve_accuracy.py` |
+| Section 5.3, Table 2, Figure 4 (the ends) | `exp6_end_bias.py`, `exp35_cap_bounds.py`, `exp31_spotify_jitter.py` |
+| Appendix D.4 (where the end songs come from) | `exp28_end_mechanism_full.py` |
 | Reversal symmetry of the HS step | `check_reversal.py` |
-| Table 4 (the HIK bound) | `exp8_lll_bound.py`, `exp33_hik_product.py`, `exp19c_strict_certificate.py` |
-| Section 4 (Poisson distance bound) | `exp36_tv_bound.py` |
-| Section 6.3 (matched sweeps) | `exp37_matched_sweep.py` |
-| Section 9.1, Table 5 (gap rejection, pruning, cached totals) | `exact_fast.py`, `exp39_exact_speed.py` |
-| Section 9.2, Table 6 (redraw, sweep, mixed-chain and end cleanups) | `postfix.py`, `exp38_postfix.py` (exact, small patterns), `exp38b_postfix_sim.py` (real and synthetic playlists) |
-| Theorem 10 (mixed chain on (k,k-1,1)) | `exp40_mixed_theory.py` |
-| Uncertified playlists | `exp14_hs_above_cutoff.py` |
-| Figure 3, irreducibility checks | `exp3b_chains.py`, `check_connectivity.py`, `exp10_insert_reducible.py` |
+| Section 5.4, Table 3 (matched sweeps) | `exp37_matched_sweep.py` |
+| Section 5.5, Appendices B and C (the HIK bound) | `exp8_lll_bound.py`, `exp33_hik_product.py`, `exp19c_strict_certificate.py`, `exp14_hs_above_cutoff.py` |
+| Section 6.1, Table 4 (gap rejection, pruning, cached totals) | `exact_fast.py`, `exp39_exact_speed.py` |
+| Section 6.2, Table 7 (redraw and other cleanups) | `postfix.py`, `exp38_postfix.py` (exact small patterns and the table's excess values), `exp38b_postfix_sim.py` (timing) |
 
 ## License
 
